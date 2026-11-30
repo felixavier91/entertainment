@@ -75,6 +75,9 @@
         #mediaPanel[hidden] { display: none; }
         #mediaPanel label { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 8px; color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; user-select: none; }
         #mediaPanel label:hover { background: #2f2f2f; }
+        #mediaPanel .media-all { display: flex; gap: 6px; padding: 2px 2px 8px; margin-bottom: 4px; border-bottom: 1px solid #333; }
+        #mediaPanel .media-all button { flex: 1; padding: 7px 8px; border: 1px solid #444; border-radius: 8px; background: #262626; color: #fff; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+        #mediaPanel .media-all button:hover { background: #333; }
         #mediaPanel input { width: 18px; height: 18px; accent-color: #3b82f6; flex: none; }
         /* Focus mode: one card on screen, swipe (or arrows) for the next */
         .focus-stage { display: flex; align-items: center; justify-content: center; gap: 14px; touch-action: pan-y; }
@@ -657,6 +660,7 @@
         <div class="controls" id="controls">
             <button type="button" id="mediaBtn" class="bar-select" title="Medium: tick any number" aria-haspopup="true" aria-expanded="false">🎞️ All media ▾</button>
             <div id="mediaPanel" hidden>
+                <div class="media-all"><button type="button" data-all="1">☑ Tick all</button><button type="button" data-all="0">☐ Untick all</button></div>
                 <label><input type="checkbox" value="movies" checked> 🎬 Movies</label>
                 <label><input type="checkbox" value="tv" checked> 📺 TV Shows</label>
                 <label><input type="checkbox" value="books" checked> 📚 Books</label>
@@ -2827,7 +2831,7 @@
         function syncMediaMenu() {
             mediaPanel.querySelectorAll('input').forEach(c => { c.checked = selectedTypes.has(c.value); });
             const on = ALL_TYPES.filter(t => selectedTypes.has(t));
-            mediaBtn.textContent = (on.length === ALL_TYPES.length ? '🎞️ All media' : on.length === 1 ? MEDIA_LABEL[on[0]] : on.map(t => MEDIA_LABEL[t].split(' ')[0]).join(' ')) + ' ▾';
+            mediaBtn.textContent = (on.length === ALL_TYPES.length ? '🎞️ All media' : !on.length ? '🎞️ No media' : on.length === 1 ? MEDIA_LABEL[on[0]] : on.map(t => MEDIA_LABEL[t].split(' ')[0]).join(' ')) + ' ▾';
         }
         function closeMediaMenu() { mediaPanel.hidden = true; mediaBtn.setAttribute('aria-expanded', 'false'); }
         mediaBtn.addEventListener('click', e => {
@@ -2846,6 +2850,11 @@
         mediaPanel.addEventListener('change', e => {
             const picked = [...mediaPanel.querySelectorAll('input:checked')].map(c => c.value);
             if (!picked.length) { e.target.checked = true; return; }
+            setMedia(picked);
+        });
+        // Tick all / Untick all: untick all empties the list so one medium can then be picked on its own
+        mediaPanel.querySelectorAll('.media-all button').forEach(b => b.addEventListener('click', () => setMedia(b.dataset.all === '1' ? ALL_TYPES : [])));
+        function setMedia(picked) {
             selectedTypes = new Set(picked);
             currentContentType = picked.length === 1 ? picked[0] : 'all';
             syncMediaMenu();
@@ -2853,7 +2862,7 @@
             updateSortLabels();
             applyFiltersAndDisplay();
             populateThemeDropdown();
-        });
+        }
         syncMediaMenu();
         updateSortLabels();
         
