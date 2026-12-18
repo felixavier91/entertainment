@@ -6351,10 +6351,6 @@
       "providers": {
         "streaming": [
           {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-          },
-          {
             "name": "Howdy Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
           }
@@ -6884,7 +6880,7 @@
       "year": 2006,
       "vote_average": 7.693,
       "vote_count": 8306,
-      "director": "Valerie Faris",
+      "director": "Jonathan Dayton",
       "actors": "Greg Kinnear, Toni Collette, Steve Carell",
       "genres": "Comedy, Drama",
       "providers": {
@@ -12683,7 +12679,7 @@
       "year": 2010,
       "vote_average": 7.3,
       "vote_count": 6087,
-      "director": "Joel Coen",
+      "director": "Ethan Coen",
       "actors": "Jeff Bridges, Hailee Steinfeld, Matt Damon",
       "genres": "Drama, Adventure, Western",
       "providers": {
@@ -17474,7 +17470,7 @@
       "year": 2012,
       "vote_average": 7.109,
       "vote_count": 1889,
-      "director": "Jonathan Dayton",
+      "director": "Valerie Faris",
       "actors": "Paul Dano, Zoe Kazan, Chris Messina",
       "genres": "Comedy, Romance, Fantasy, Drama",
       "providers": {
@@ -18342,7 +18338,7 @@
       "year": 2012,
       "vote_average": 7.325,
       "vote_count": 1850,
-      "director": "Matthieu Delaporte",
+      "director": "Alexandre de La Patellière",
       "actors": "Patrick Bruel, Valérie Benguigui, Charles Berling",
       "genres": "Comedy",
       "providers": {
@@ -22285,14 +22281,6 @@
           {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-          },
-          {
-            "name": "TBS",
-            "logo": "https://image.tmdb.org/t/p/original/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png"
-          },
-          {
-            "name": "tru TV",
-            "logo": "https://image.tmdb.org/t/p/original/sksAwn7y5P55CNGZ2znVuwLNM8S.png"
           }
         ]
       },
@@ -22672,7 +22660,7 @@
       "year": 2014,
       "vote_average": 7.463,
       "vote_count": 3410,
-      "director": "Richard Glatzer",
+      "director": "Wash Westmoreland",
       "actors": "Julianne Moore, Kate Bosworth, Shane McRae",
       "genres": "Drama",
       "providers": {
@@ -23635,7 +23623,7 @@
       "year": 2014,
       "vote_average": 6.608,
       "vote_count": 851,
-      "director": "Aaron Moorhead",
+      "director": "Justin Benson",
       "actors": "Lou Taylor Pucci, Nadia Hilker, Nick Nevern",
       "genres": "Horror, Romance, Science Fiction",
       "providers": {
@@ -31910,7 +31898,7 @@
       "year": 2016,
       "vote_average": 6.939,
       "vote_count": 901,
-      "director": "Katharina Schöde",
+      "director": "Felix Fuchssteiner",
       "actors": "Maria Ehrich, Jannis Niewöhner, Peter Simonischek",
       "genres": "Fantasy, Action, Mystery",
       "providers": {
@@ -33408,7 +33396,7 @@
       "year": 2017,
       "vote_average": 6.665,
       "vote_count": 13328,
-      "director": "Espen Sandberg",
+      "director": "Joachim Rønning",
       "actors": "Johnny Depp, Javier Bardem, Geoffrey Rush",
       "genres": "Adventure, Action, Fantasy",
       "providers": {
@@ -36884,7 +36872,7 @@
       "year": 2017,
       "vote_average": 6.486,
       "vote_count": 809,
-      "director": "Steeve Léonard",
+      "director": "Caroline Labrèche",
       "actors": "Diego Klattenhoff, Charlotte Sullivan, Brett Donahue",
       "genres": "Thriller, Drama, Horror",
       "providers": {
@@ -38250,7 +38238,7 @@
       "year": 2017,
       "vote_average": 7.441,
       "vote_count": 634,
-      "director": "Grand Corps Malade",
+      "director": "Mehdi Idir",
       "actors": "Pablo Pauly, Soufiane Guerrab, Moussa Mansaly",
       "genres": "Drama, Comedy",
       "providers": {
@@ -38301,7 +38289,7 @@
       "year": 2018,
       "vote_average": 8.2,
       "vote_count": 33683,
-      "director": "Anthony Russo",
+      "director": "Joe Russo",
       "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genres": "Adventure, Action, Science Fiction",
       "providers": {
@@ -44228,7 +44216,7 @@
       "year": 2018,
       "vote_average": 7.372,
       "vote_count": 392,
-      "director": "Eric Métayer",
+      "director": "Andréa Bescond",
       "actors": "Andréa Bescond, Karin Viard, Clovis Cornillac",
       "genres": "Drama, Comedy",
       "providers": {
@@ -49134,7 +49122,7 @@
       "year": 2019,
       "vote_average": 7.613,
       "vote_count": 1213,
-      "director": "Kleber Mendonça Filho",
+      "director": "Juliano Dornelles",
       "actors": "Bárbara Colen, Thomás Aquino, Silvero Pereira",
       "genres": "Mystery, Western, Thriller",
       "providers": {
@@ -51622,7 +51610,7 @@
       "year": 2019,
       "vote_average": 6.862,
       "vote_count": 283,
-      "director": "Aitor Arregi",
+      "director": "Jon Garaño",
       "actors": "Antonio de la Torre, Belén Cuesta, Vicente Vergara",
       "genres": "Drama, History, Thriller",
       "providers": {
@@ -51729,7 +51717,7 @@
       "year": 2019,
       "vote_average": 6.798,
       "vote_count": 228,
-      "director": "Cary Solomon",
+      "director": "Chuck Konzelman",
       "actors": "Ashley Bratcher, Brooks Ryan, Robia LaMorte",
       "genres": "Drama",
       "providers": {
@@ -51983,7 +51971,7 @@
       "year": 2019,
       "vote_average": 6.5,
       "vote_count": 295,
-      "director": "Ricky Hess",
+      "director": "Brandon Thaxton",
       "actors": "Baby Norman, Jeremy Michael Grey, R.C. Sayyah",
       "genres": "Horror, Science Fiction, Comedy",
       "providers": {
@@ -56225,7 +56213,7 @@
       "year": 2020,
       "vote_average": 6.313,
       "vote_count": 254,
-      "director": "Frederik Louis Hviid",
+      "director": "Anders Ølholm",
       "actors": "Jacob Lohmann, Simon Sears, Tarek Zayat",
       "genres": "Action, Crime",
       "providers": {
@@ -56966,7 +56954,7 @@
       "year": 2020,
       "vote_average": 6.505,
       "vote_count": 849,
-      "director": "Alice Mathias",
+      "director": "Al Campbell",
       "actors": "Samuel L. Jackson, Hugh Grant, Lisa Kudrow",
       "genres": "Comedy",
       "providers": {
@@ -58566,7 +58554,7 @@
       "vote_average": 6.6,
       "vote_count": 216,
       "director": "Claudio Noce",
-      "actors": "Pierfrancesco Favino, Barbara Ronchi, Francesco Gheghi",
+      "actors": "Mattia Garaci, Pierfrancesco Favino, Barbara Ronchi",
       "genres": "Drama",
       "providers": {
         "streaming": []
@@ -61564,10 +61552,6 @@
             "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
           },
           {
-            "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-          },
-          {
             "name": "Fandor",
             "logo": "https://image.tmdb.org/t/p/original/vR0RxwoqbM0ZP10LR3uT6rpuamc.png"
           },
@@ -63063,7 +63047,7 @@
       "year": 2021,
       "vote_average": 6.619,
       "vote_count": 488,
-      "director": "Gastón Duprat",
+      "director": "Mariano Cohn",
       "actors": "Penélope Cruz, Antonio Banderas, Oscar Martínez",
       "genres": "Comedy, Drama",
       "providers": {
@@ -66484,7 +66468,7 @@
       "year": 2021,
       "vote_average": 6.471,
       "vote_count": 156,
-      "director": "Elizabeta Vidovic",
+      "director": "Kathryn Michelle",
       "actors": "Yancy Butler, Izabela Vidovic, George H. Xanthis",
       "genres": "Horror",
       "providers": {
@@ -68084,7 +68068,7 @@
       "year": 2022,
       "vote_average": 6.357,
       "vote_count": 1369,
-      "director": "Barbara Białowąs",
+      "director": "Tomasz Mandes",
       "actors": "Anna-Maria Sieklucka, Michele Morrone, Simone Susinna",
       "genres": "Romance, Drama",
       "providers": {
@@ -69715,7 +69699,7 @@
       "year": 2022,
       "vote_average": 7.26,
       "vote_count": 1844,
-      "director": "Channing Tatum",
+      "director": "Reid Carolin",
       "actors": "Channing Tatum, Aavi Haas, Ryder McLaughlin",
       "genres": "Drama, Comedy",
       "providers": {
@@ -71339,7 +71323,7 @@
       "year": 2022,
       "vote_average": 6.266,
       "vote_count": 295,
-      "director": "Adam Patterson",
+      "director": "Declan Lawn",
       "actors": "Gemma Arterton, James Norton, Marisa Abela",
       "genres": "Thriller, Drama",
       "providers": {
@@ -73344,7 +73328,7 @@
       "year": 2022,
       "vote_average": 6.289,
       "vote_count": 480,
-      "director": "Emmanuel Marre",
+      "director": "Julie Lecoustre",
       "actors": "Adèle Exarchopoulos, Alexandre Perrier, Mara Taquin",
       "genres": "Drama, Comedy",
       "providers": {
@@ -76322,7 +76306,7 @@
       "year": 2023,
       "vote_average": 6.903,
       "vote_count": 3470,
-      "director": "Matt Bettinelli-Olpin",
+      "director": "Tyler Gillett",
       "actors": "Melissa Barrera, Jenna Ortega, Jasmin Savoy Brown",
       "genres": "Horror, Thriller, Crime",
       "providers": {
@@ -76631,7 +76615,7 @@
       "year": 2023,
       "vote_average": 7.135,
       "vote_count": 4176,
-      "director": "Danny Philippou",
+      "director": "Michael Philippou",
       "actors": "Sophie Wilde, Alexandra Jensen, Joe Bird",
       "genres": "Horror",
       "providers": {
@@ -77783,7 +77767,7 @@
       "year": 2023,
       "vote_average": 7.363,
       "vote_count": 1414,
-      "director": "Will Merrick",
+      "director": "Nicholas D. Johnson",
       "actors": "Storm Reid, Joaquim de Almeida, Ken Leung",
       "genres": "Drama, Mystery, Thriller",
       "providers": {
@@ -78931,14 +78915,6 @@
           {
             "name": "HBO Max Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-          },
-          {
-            "name": "TBS",
-            "logo": "https://image.tmdb.org/t/p/original/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png"
-          },
-          {
-            "name": "tru TV",
-            "logo": "https://image.tmdb.org/t/p/original/sksAwn7y5P55CNGZ2znVuwLNM8S.png"
           },
           {
             "name": "HBO Max",
@@ -81203,7 +81179,7 @@
       "year": 2023,
       "vote_average": 6.725,
       "vote_count": 577,
-      "director": "Cary Solomon",
+      "director": "Chuck Konzelman",
       "actors": "Sean Patrick Flanery, Jordan Belfi, Tom Ohmer",
       "genres": "Horror, Drama",
       "providers": {
@@ -83702,7 +83678,7 @@
       "year": 2023,
       "vote_average": 6.4,
       "vote_count": 134,
-      "director": "Evren Karabıyık Günaydın",
+      "director": "Murat Saraçoğlu",
       "actors": "Ayça Ayşin Turan, Ekin Koç, Zerrin Sümer",
       "genres": "Romance, Comedy",
       "providers": {
@@ -83788,7 +83764,16 @@
       "actors": "Tatum Matthews, Franklin Ritch, Sinda Nichols",
       "genres": "Science Fiction, Thriller, Mystery",
       "providers": {
-        "streaming": []
+        "streaming": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ]
       },
       "type": "movie"
     },
@@ -84563,10 +84548,6 @@
           {
             "name": "Paramount+ Roku Premium Channel",
             "logo": "https://image.tmdb.org/t/p/original/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
-          },
-          {
-            "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
           }
         ]
       },
@@ -86827,6 +86808,10 @@
             "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
           },
           {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+          },
+          {
             "name": "TNT",
             "logo": "https://image.tmdb.org/t/p/original/6cgMswJ1yXtJLP1uJhM476h2WTH.png"
           },
@@ -88051,7 +88036,7 @@
       "year": 2024,
       "vote_average": 6.637,
       "vote_count": 2345,
-      "director": "Tyler Gillett",
+      "director": "Matt Bettinelli-Olpin",
       "actors": "Melissa Barrera, Dan Stevens, Alisha Weir",
       "genres": "Horror, Thriller, Comedy",
       "providers": {
@@ -89432,7 +89417,7 @@
       "year": 2024,
       "vote_average": 6.638,
       "vote_count": 318,
-      "director": "Will Speck",
+      "director": "Josh Gordon",
       "actors": "Anthony Ramos, Naomi Scott, Kristofer Hivju",
       "genres": "Science Fiction, Comedy, Action",
       "providers": {
@@ -89728,7 +89713,7 @@
       "year": 2024,
       "vote_average": 7.214,
       "vote_count": 653,
-      "director": "Logan George",
+      "director": "Celine Held",
       "actors": "Dylan O'Brien, Eliza Scanlen, Caroline Falk",
       "genres": "Mystery, Science Fiction, Thriller",
       "providers": {
@@ -94029,7 +94014,7 @@
       "year": 2024,
       "vote_average": 6.975,
       "vote_count": 99,
-      "director": "Peng Damo",
+      "director": "Yan Fei",
       "actors": "Shen Teng, Ma Li, Shi Pengyuan",
       "genres": "Comedy",
       "providers": {
@@ -95243,7 +95228,7 @@
       "year": 2024,
       "vote_average": 6.6,
       "vote_count": 204,
-      "director": "Veronika Franz",
+      "director": "Severin Fiala",
       "actors": "Anja Plaschg, Maria Hofstätter, David Scheid",
       "genres": "Drama, Mystery, History, Horror",
       "providers": {
@@ -95661,7 +95646,7 @@
       "year": 2024,
       "vote_average": 7.251,
       "vote_count": 193,
-      "director": "Maryam Moghaddam",
+      "director": "Behtash Sanaeeha",
       "actors": "Lily Farhadpour, Esmaeel Mehrabi, Mansoureh Ilkhani",
       "genres": "Drama, Comedy, Romance",
       "providers": {
@@ -97428,7 +97413,7 @@
       "year": 2024,
       "vote_average": 6.4,
       "vote_count": 155,
-      "director": "Zoran Boukherma",
+      "director": "Ludovic Boukherma",
       "actors": "Paul Kircher, Angelina Woreth, Sayyid El Alami",
       "genres": "Drama",
       "providers": {
@@ -109010,7 +108995,7 @@
       "year": 2025,
       "vote_average": 7.4,
       "vote_count": 51,
-      "director": "Natalie Musteata",
+      "director": "Alexandre Singh",
       "actors": "Zar Amir Ebrahimi, Luàna Bajrami, Aurélie Boquien",
       "genres": "Drama, Fantasy, Science Fiction",
       "providers": {
@@ -109456,7 +109441,7 @@
       "year": 2025,
       "vote_average": 6.5,
       "vote_count": 160,
-      "director": "Muriel Coulin",
+      "director": "Delphine Coulin",
       "actors": "Vincent Lindon, Benjamin Voisin, Stefan Crepon",
       "genres": "Drama",
       "providers": {
@@ -114195,7 +114180,7 @@
       "vote_average": 6.94,
       "vote_count": 141,
       "director": "Ben Gregor",
-      "actors": "Billie Gadsdon, Nicola Coughlan, Delilah Bennett-Cardy",
+      "actors": "Billie Gadsdon, Delilah Bennett-Cardy, Phoenix Laroche",
       "genres": "Adventure, Family, Fantasy",
       "providers": {
         "streaming": [
@@ -128417,6 +128402,22 @@
             "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
           },
           {
+            "name": "Paramount Plus Premium",
+            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+          },
+          {
+            "name": "Paramount Plus Essential",
+            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
             "name": "Paramount+ Roku Premium Channel",
             "logo": "https://image.tmdb.org/t/p/original/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
           },
@@ -141904,6 +141905,10 @@
       "providers": {
         "streaming": [
           {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          },
+          {
             "name": "Paramount Plus Premium",
             "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
           },
@@ -142148,7 +142153,7 @@
       "year": 2019,
       "vote_average": 8.873,
       "vote_count": 1114,
-      "actors": "Elizabeth Tabish",
+      "actors": "Shahar Isaac, Elizabeth Tabish, Paras Patel",
       "genres": "Action & Adventure, Family, Drama",
       "tv_status": {
         "status": "Returning Series",
@@ -152502,7 +152507,7 @@
           "season": 6,
           "episode": 9,
           "air_date": "2027-01-13",
-          "name": "Episode 9"
+          "name": "Viral"
         }
       },
       "providers": {
@@ -172121,7 +172126,7 @@
       "year": 2024,
       "vote_average": 7.6,
       "vote_count": 86,
-      "actors": "Alexandre Rodrigues, Roberta Rodrigues, Andréia Horta",
+      "actors": "Edson Oliveira, Carol Dall Farra, Aretha Sadick",
       "genres": "Crime, Drama",
       "tv_status": {
         "status": "Returning Series",
@@ -190708,7 +190713,7 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-18T12:11:49.105105",
+    "generated_at": "2026-12-18T17:34:33.951524",
     "start_date": "1990-01-01",
     "end_date": "2026-12-18",
     "start_year": 1990,
