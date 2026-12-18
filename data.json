@@ -1615,7 +1615,7 @@
       "year": 1997,
       "vote_average": 7.966,
       "vote_count": 2203,
-      "director": "Massimo Venier",
+      "director": "Aldo Baglio",
       "actors": "Aldo Baglio, Giovanni Storti, Giacomo Poretti",
       "genres": "Comedy",
       "providers": {
@@ -5415,7 +5415,7 @@
       "year": 2004,
       "vote_average": 7.324,
       "vote_count": 1500,
-      "director": "Parkpoom Wongpoom",
+      "director": "Banjong Pisanthanakun",
       "actors": "Ananda Everingham, Natthaweeranuch Thongmee, Achita Sikamana",
       "genres": "Horror, Mystery, Thriller",
       "providers": {
@@ -6888,7 +6888,7 @@
       "year": 2006,
       "vote_average": 7.693,
       "vote_count": 8306,
-      "director": "Valerie Faris",
+      "director": "Jonathan Dayton",
       "actors": "Greg Kinnear, Toni Collette, Steve Carell",
       "genres": "Comedy, Drama",
       "providers": {
@@ -14381,7 +14381,7 @@
       "year": 2011,
       "vote_average": 8.274,
       "vote_count": 19222,
-      "director": "Éric Toledano",
+      "director": "Olivier Nakache",
       "actors": "François Cluzet, Omar Sy, Anne Le Ny",
       "genres": "Drama, Comedy",
       "providers": {
@@ -16008,7 +16008,7 @@
       "year": 2011,
       "vote_average": 7.06,
       "vote_count": 487,
-      "director": "Jean-Pierre Dardenne",
+      "director": "Luc Dardenne",
       "actors": "Cécile de France, Thomas Doret, Jérémie Renier",
       "genres": "Drama",
       "providers": {
@@ -17500,7 +17500,7 @@
       "year": 2012,
       "vote_average": 7.109,
       "vote_count": 1889,
-      "director": "Valerie Faris",
+      "director": "Jonathan Dayton",
       "actors": "Paul Dano, Zoe Kazan, Chris Messina",
       "genres": "Comedy, Romance, Fantasy, Drama",
       "providers": {
@@ -22453,7 +22453,7 @@
       "year": 2014,
       "vote_average": 7.546,
       "vote_count": 4215,
-      "director": "Taika Waititi",
+      "director": "Jemaine Clement",
       "actors": "Jemaine Clement, Taika Waititi, Jonny Brugh",
       "genres": "Comedy, Horror",
       "providers": {
@@ -23653,7 +23653,7 @@
       "year": 2014,
       "vote_average": 6.608,
       "vote_count": 851,
-      "director": "Aaron Moorhead",
+      "director": "Justin Benson",
       "actors": "Lou Taylor Pucci, Nadia Hilker, Nick Nevern",
       "genres": "Horror, Romance, Science Fiction",
       "providers": {
@@ -23721,7 +23721,7 @@
       "year": 2014,
       "vote_average": 6.801,
       "vote_count": 2066,
-      "director": "Philippe Lacheau",
+      "director": "Nicolas Benamou",
       "actors": "Philippe Lacheau, Alice David, Vincent Desagnat",
       "genres": "Comedy",
       "providers": {
@@ -31932,7 +31932,7 @@
       "year": 2016,
       "vote_average": 6.939,
       "vote_count": 901,
-      "director": "Katharina Schöde",
+      "director": "Felix Fuchssteiner",
       "actors": "Maria Ehrich, Jannis Niewöhner, Peter Simonischek",
       "genres": "Fantasy, Action, Mystery",
       "providers": {
@@ -33430,7 +33430,7 @@
       "year": 2017,
       "vote_average": 6.665,
       "vote_count": 13327,
-      "director": "Espen Sandberg",
+      "director": "Joachim Rønning",
       "actors": "Johnny Depp, Javier Bardem, Geoffrey Rush",
       "genres": "Adventure, Action, Fantasy",
       "providers": {
@@ -42009,7 +42009,7 @@
       "year": 2018,
       "vote_average": 6.919,
       "vote_count": 1564,
-      "director": "Anouk Whissell",
+      "director": "Yoann-Karl Whissell",
       "actors": "Graham Verchere, Judah Lewis, Caleb Emery",
       "genres": "Drama, Horror, Mystery",
       "providers": {
@@ -44250,7 +44250,7 @@
       "year": 2018,
       "vote_average": 7.372,
       "vote_count": 392,
-      "director": "Andréa Bescond",
+      "director": "Eric Métayer",
       "actors": "Andréa Bescond, Karin Viard, Clovis Cornillac",
       "genres": "Drama, Comedy",
       "providers": {
@@ -44466,14 +44466,40 @@
       "type": "movie"
     },
     {
+      "id": 451713,
+      "title": "An Impossible Love",
+      "overview": "A chronicle of the unconditional love between a mother and her daughter, from 1958 to the present day, which is endangered by an unsteady and manipulative father.",
+      "poster_path": "/phFDdkD7BHrKsISBOZrj9Q4gRIL.jpg",
+      "release_date": "2018-11-07",
+      "year": 2018,
+      "vote_average": 6.593,
+      "vote_count": 242,
+      "director": "Catherine Corsini",
+      "actors": "Virginie Efira, Niels Schneider, Jehnny Beth",
+      "genres": "Drama, Romance, History",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Chai Flicks",
+            "logo": "https://image.tmdb.org/t/p/original/b1cu4YuZF6xRagXjCjVeZBbnSD2.png"
+          },
+          {
+            "name": "Strand Releasing Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/ugFLagb0elt6ssH89oY85UxXd4d.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
       "id": 541660,
       "title": "Loro",
       "overview": "Internationally released Director's Cut of \"Loro 1\" and \"Loro 2\", which were released separately as two movies in Italy. The film talks about the group of businessmen and politicians – the Loro (Them) from the title – who live and act near to media tycoon and politician Silvio Berlusconi in the years between 2006 and 2009.",
       "poster_path": "/yAogxeovs5HpzhD4UbrDsSybtp7.jpg",
       "release_date": "2018-09-13",
       "year": 2018,
-      "vote_average": 6.696,
-      "vote_count": 363,
+      "vote_average": 6.699,
+      "vote_count": 364,
       "director": "Paolo Sorrentino",
       "actors": "Toni Servillo, Elena Sofia Ricci, Riccardo Scamarcio",
       "genres": "Drama",
@@ -44496,34 +44522,77 @@
       "type": "movie"
     },
     {
-      "id": 514575,
-      "title": "A Twelve-Year Night",
-      "overview": "Uruguay, 1973. Having been crushed by the military dictatorship, surviving members of the Tupamaro guerillas are imprisoned and tortured. They must find a way to endure the coming 12 years.",
-      "poster_path": "/k1SEABHjk34flsBQigm9ygMuUM4.jpg",
-      "release_date": "2018-09-20",
+      "id": 447856,
+      "title": "Pad Man",
+      "overview": "Upon realizing the extent to which women are affected by their menses, a man sets out to create a sanitary pad machine and to provide inexpensive sanitary pads to the women of rural India.",
+      "poster_path": "/guI9SEqpZ6A0mhYpngb1gwAy6N2.jpg",
+      "release_date": "2018-02-09",
       "year": 2018,
-      "vote_average": 7.3,
-      "vote_count": 316,
-      "director": "Álvaro Brechner",
-      "actors": "Antonio de la Torre, Chino Darín, Alfonso Tort",
-      "genres": "Drama, Crime, History",
+      "vote_average": 7.477,
+      "vote_count": 260,
+      "director": "R. Balki",
+      "actors": "Akshay Kumar, Radhika Apte, Sonam Kapoor Ahuja",
+      "genres": "Comedy, Drama",
       "providers": {
         "streaming": []
       },
       "type": "movie"
     },
     {
-      "id": 484751,
-      "title": "Through the Fire",
-      "overview": "Franck is a firefighter in Paris. He saves people. He lives at the station with his wife, who is about to have twins. He’s happy. During a call out to a fire, he puts himself in danger, to save his men. He’s going to have to learn to live again and accept to be the one being saved, this time.",
-      "poster_path": "/mt9Knw6Cau64d9JZJwOM3LtlXW2.jpg",
-      "release_date": "2018-11-28",
+      "id": 515911,
+      "title": "Lady J",
+      "overview": "When a romance between a widow and a notorious libertine takes an unexpected turn, Mademoiselle de Joncquières becomes instrumental to one lover’s plans for revenge.",
+      "poster_path": "/bMws6ZcTwEynkst5PU3Z8OD9wiH.jpg",
+      "release_date": "2018-09-12",
       "year": 2018,
-      "vote_average": 7.3,
-      "vote_count": 732,
-      "director": "Frédéric Tellier",
-      "actors": "Pierre Niney, Anaïs Demoustier, Vincent Rottiers",
-      "genres": "Drama",
+      "vote_average": 6.4,
+      "vote_count": 299,
+      "director": "Emmanuel Mouret",
+      "actors": "Cécile de France, Édouard Baer, Laure Calamy",
+      "genres": "Drama, Romance",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 546630,
+      "title": "100 Things",
+      "overview": "Best friends Toni and Paul decide to relinquish all of their belongings for 100 days, whereby they receive one of their items back on each day. During this challenge the two realize, that the only thing they cannot be without is their friendship. A story about contemporary materialism and the quest for the truly important things in life.",
+      "poster_path": "/yTfpEmMitPaOOmzRZ3NGvLhamz6.jpg",
+      "release_date": "2018-12-06",
+      "year": 2018,
+      "vote_average": 6.56,
+      "vote_count": 335,
+      "director": "Florian David Fitz",
+      "actors": "Florian David Fitz, Matthias Schweighöfer, Miriam Stein",
+      "genres": "Comedy, Drama",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 513399,
+      "title": "Super Crazy",
+      "overview": "A 36-year-old meek woman realizes that there’s younger people trying to outpace her doing much less, so she makes a risky change by removing her filter.",
+      "poster_path": "/xKT9Mv1SB7pW9TLOcmhcm9BH4Pc.jpg",
+      "release_date": "2018-07-04",
+      "year": 2018,
+      "vote_average": 6.696,
+      "vote_count": 268,
+      "director": "Martino Zaidelis",
+      "actors": "Natalia Oreiro, Fernán Mirás, Diego Torres",
+      "genres": "Comedy",
       "providers": {
         "streaming": []
       },
@@ -44564,6 +44633,123 @@
       "type": "movie"
     },
     {
+      "id": 498249,
+      "title": "Bad Seeds",
+      "overview": "Wael, a former street child, makes a living from small scams with his adoptive mother and partner-in-crime Monique. When this unconventional duo swindles the wrong guy, Victor, an old acquaintance of Monique now in charge of a support organization for troubled teens, they have no choice but to become his interim secretary and educator in order to redeem themselves.",
+      "poster_path": "/sJJWdXTi7ybxLd3mSILD7XxwYzh.jpg",
+      "release_date": "2018-11-21",
+      "year": 2018,
+      "vote_average": 7.586,
+      "vote_count": 649,
+      "director": "Kheiron",
+      "actors": "Kheiron, Catherine Deneuve, André Dussollier",
+      "genres": "Comedy, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 478159,
+      "title": "Patrick",
+      "overview": "A woman's chaotic life becomes more complicated when she inherits her grandmother's dog.",
+      "poster_path": "/zzo0rfLxgcbUPfjT3yjBYioFpv9.jpg",
+      "release_date": "2018-06-29",
+      "year": 2018,
+      "vote_average": 6.731,
+      "vote_count": 268,
+      "director": "Mandie Fletcher",
+      "actors": "Beattie Edmondson, Ed Skrein, Tom Bennett",
+      "genres": "Family, Comedy",
+      "providers": {
+        "streaming": [
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 484751,
+      "title": "Through the Fire",
+      "overview": "Franck is a firefighter in Paris. He saves people. He lives at the station with his wife, who is about to have twins. He’s happy. During a call out to a fire, he puts himself in danger, to save his men. He’s going to have to learn to live again and accept to be the one being saved, this time.",
+      "poster_path": "/mt9Knw6Cau64d9JZJwOM3LtlXW2.jpg",
+      "release_date": "2018-11-28",
+      "year": 2018,
+      "vote_average": 7.3,
+      "vote_count": 732,
+      "director": "Frédéric Tellier",
+      "actors": "Pierre Niney, Anaïs Demoustier, Vincent Rottiers",
+      "genres": "Drama",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 519035,
+      "title": "Nappily Ever After",
+      "overview": "After an accident at the hair salon, Violet realizes she's not living life to the fullest. A soulful barber helps her put the pieces back together.",
+      "poster_path": "/lxXsGqxUwSxypffv8hn3r332jf4.jpg",
+      "release_date": "2018-09-21",
+      "year": 2018,
+      "vote_average": 7.188,
+      "vote_count": 845,
+      "director": "Haifaa al-Mansour",
+      "actors": "Sanaa Lathan, Ricky Whittle, Ernie Hudson",
+      "genres": "Comedy, Romance, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 538362,
+      "title": "On My Skin",
+      "overview": "The incredible true story behind the most controversial Italian court cases in recent years. Stefano Cucchi was arrested for a minor crime and mysteriously found dead during his detention. In one week's time, a family is changed forever.",
+      "poster_path": "/rwPgE6fLxuJmPWi8fFjgENJMAjr.jpg",
+      "release_date": "2018-09-12",
+      "year": 2018,
+      "vote_average": 8.004,
+      "vote_count": 1912,
+      "director": "Alessio Cremonini",
+      "actors": "Alessandro Borghi, Max Tortora, Jasmine Trinca",
+      "genres": "Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
       "id": 315205,
       "title": "Good Manners",
       "overview": "Clara, a lonely nurse from the outskirts of São Paulo, is hired by mysterious and wealthy Ana as the nanny for her unborn child. The two women develop a strong bond, but soon Clara discovers a terrifying secret about the child.",
@@ -44572,7 +44758,7 @@
       "year": 2018,
       "vote_average": 6.5,
       "vote_count": 244,
-      "director": "Marco Dutra",
+      "director": "Juliana Rojas",
       "actors": "Isabél Zuaa, Marjorie Estiano, Miguel Lobo",
       "genres": "Fantasy, Horror, Mystery, Drama",
       "providers": {
@@ -44606,43 +44792,17 @@
       "type": "movie"
     },
     {
-      "id": 538362,
-      "title": "On My Skin",
-      "overview": "The incredible true story behind the most controversial Italian court cases in recent years. Stefano Cucchi was arrested for a minor crime and mysteriously found dead during his detention. In one week's time, a family is changed forever.",
-      "poster_path": "/rwPgE6fLxuJmPWi8fFjgENJMAjr.jpg",
-      "release_date": "2018-09-12",
+      "id": 460059,
+      "title": "Burn Out",
+      "overview": "Tony, a promising young motorcycle racer, is forced to do perilous drug runs to save the mother of his child from a dangerous mobster.",
+      "poster_path": "/3LeFOvzjZuIC7cQiXDeSIy1ym7a.jpg",
+      "release_date": "2018-01-03",
       "year": 2018,
-      "vote_average": 8.005,
-      "vote_count": 1911,
-      "director": "Alessio Cremonini",
-      "actors": "Alessandro Borghi, Max Tortora, Jasmine Trinca",
-      "genres": "Drama",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "name": "Netflix Standard with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 546630,
-      "title": "100 Things",
-      "overview": "Best friends Toni and Paul decide to relinquish all of their belongings for 100 days, whereby they receive one of their items back on each day. During this challenge the two realize, that the only thing they cannot be without is their friendship. A story about contemporary materialism and the quest for the truly important things in life.",
-      "poster_path": "/yTfpEmMitPaOOmzRZ3NGvLhamz6.jpg",
-      "release_date": "2018-12-06",
-      "year": 2018,
-      "vote_average": 6.56,
-      "vote_count": 335,
-      "director": "Florian David Fitz",
-      "actors": "Florian David Fitz, Matthias Schweighöfer, Miriam Stein",
-      "genres": "Comedy, Drama",
+      "vote_average": 6.71,
+      "vote_count": 479,
+      "director": "Yann Gozlan",
+      "actors": "François Civil, Olivier Rabourdin, Manon Azem",
+      "genres": "Action, Thriller, Crime",
       "providers": {
         "streaming": []
       },
@@ -44721,103 +44881,34 @@
       "type": "movie"
     },
     {
-      "id": 519035,
-      "title": "Nappily Ever After",
-      "overview": "After an accident at the hair salon, Violet realizes she's not living life to the fullest. A soulful barber helps her put the pieces back together.",
-      "poster_path": "/lxXsGqxUwSxypffv8hn3r332jf4.jpg",
-      "release_date": "2018-09-21",
+      "id": 514575,
+      "title": "A Twelve-Year Night",
+      "overview": "Uruguay, 1973. Having been crushed by the military dictatorship, surviving members of the Tupamaro guerillas are imprisoned and tortured. They must find a way to endure the coming 12 years.",
+      "poster_path": "/k1SEABHjk34flsBQigm9ygMuUM4.jpg",
+      "release_date": "2018-09-20",
       "year": 2018,
-      "vote_average": 7.188,
-      "vote_count": 845,
-      "director": "Haifaa al-Mansour",
-      "actors": "Sanaa Lathan, Ricky Whittle, Ernie Hudson",
-      "genres": "Comedy, Romance, Drama",
+      "vote_average": 7.3,
+      "vote_count": 316,
+      "director": "Álvaro Brechner",
+      "actors": "Antonio de la Torre, Chino Darín, Alfonso Tort",
+      "genres": "Drama, Crime, History",
       "providers": {
-        "streaming": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "name": "Netflix Standard with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ]
+        "streaming": []
       },
       "type": "movie"
     },
     {
-      "id": 515911,
-      "title": "Lady J",
-      "overview": "When a romance between a widow and a notorious libertine takes an unexpected turn, Mademoiselle de Joncquières becomes instrumental to one lover’s plans for revenge.",
-      "poster_path": "/bMws6ZcTwEynkst5PU3Z8OD9wiH.jpg",
+      "id": 502422,
+      "title": "Thunder Road",
+      "overview": "A police officer faces a personal meltdown following a divorce and the death of his mother.",
+      "poster_path": "/ynljTdiGVUCJJ6THSZi22SBoQAR.jpg",
       "release_date": "2018-09-12",
       "year": 2018,
-      "vote_average": 6.423,
-      "vote_count": 298,
-      "director": "Emmanuel Mouret",
-      "actors": "Cécile de France, Édouard Baer, Laure Calamy",
-      "genres": "Drama, Romance",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "name": "Netflix Standard with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 480736,
-      "title": "25 km/h",
-      "overview": "A road movie about two very different brothers who have not seen each other for 20 years: city manager Christian  and cabinetmaker Georg, who never left their hometown and took care of their father until his passing.  After their fathers funeral, the brothers decide on a whim, and with some help from the alcohol, to fulfil their old dream: travel trough Germany together on their mopeds.",
-      "poster_path": "/gux7726i4VdKCGZFyeN6lL4Rvr3.jpg",
-      "release_date": "2018-10-31",
-      "year": 2018,
-      "vote_average": 6.854,
-      "vote_count": 250,
-      "director": "Markus Goller",
-      "actors": "Lars Eidinger, Bjarne Mädel, Sandra Hüller",
-      "genres": "Comedy, Drama, Adventure, Family",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 460059,
-      "title": "Burn Out",
-      "overview": "Tony, a promising young motorcycle racer, is forced to do perilous drug runs to save the mother of his child from a dangerous mobster.",
-      "poster_path": "/3LeFOvzjZuIC7cQiXDeSIy1ym7a.jpg",
-      "release_date": "2018-01-03",
-      "year": 2018,
-      "vote_average": 6.71,
-      "vote_count": 479,
-      "director": "Yann Gozlan",
-      "actors": "François Civil, Olivier Rabourdin, Manon Azem",
-      "genres": "Action, Thriller, Crime",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 513399,
-      "title": "Super Crazy",
-      "overview": "A 36-year-old meek woman realizes that there’s younger people trying to outpace her doing much less, so she makes a risky change by removing her filter.",
-      "poster_path": "/xKT9Mv1SB7pW9TLOcmhcm9BH4Pc.jpg",
-      "release_date": "2018-07-04",
-      "year": 2018,
-      "vote_average": 6.696,
-      "vote_count": 268,
-      "director": "Martino Zaidelis",
-      "actors": "Natalia Oreiro, Fernán Mirás, Diego Torres",
-      "genres": "Comedy",
+      "vote_average": 6.771,
+      "vote_count": 475,
+      "director": "Jim Cummings",
+      "actors": "Jim Cummings, Kendal Farr, Nican Robinson",
+      "genres": "Comedy, Drama",
       "providers": {
         "streaming": []
       },
@@ -44872,6 +44963,23 @@
             "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
           }
         ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 480736,
+      "title": "25 km/h",
+      "overview": "A road movie about two very different brothers who have not seen each other for 20 years: city manager Christian  and cabinetmaker Georg, who never left their hometown and took care of their father until his passing.  After their fathers funeral, the brothers decide on a whim, and with some help from the alcohol, to fulfil their old dream: travel trough Germany together on their mopeds.",
+      "poster_path": "/gux7726i4VdKCGZFyeN6lL4Rvr3.jpg",
+      "release_date": "2018-10-31",
+      "year": 2018,
+      "vote_average": 6.854,
+      "vote_count": 250,
+      "director": "Markus Goller",
+      "actors": "Lars Eidinger, Bjarne Mädel, Sandra Hüller",
+      "genres": "Comedy, Drama, Adventure, Family",
+      "providers": {
+        "streaming": []
       },
       "type": "movie"
     },
@@ -44936,7 +45044,7 @@
       "year": 2018,
       "vote_average": 6.945,
       "vote_count": 299,
-      "director": "Fabio D'Innocenzo",
+      "director": "Damiano D'Innocenzo",
       "actors": "Andrea Carpenzano, Matteo Olivetti, Milena Mancini",
       "genres": "Crime, Drama",
       "providers": {
@@ -45702,7 +45810,7 @@
       "year": 2019,
       "vote_average": 7.093,
       "vote_count": 6130,
-      "director": "Matt Bettinelli-Olpin",
+      "director": "Tyler Gillett",
       "actors": "Samara Weaving, Adam Brody, Mark O'Brien",
       "genres": "Horror, Comedy",
       "providers": {
@@ -50129,7 +50237,7 @@
       "year": 2019,
       "vote_average": 7.759,
       "vote_count": 1023,
-      "director": "Éric Toledano",
+      "director": "Olivier Nakache",
       "actors": "Vincent Cassel, Reda Kateb, Hélène Vincent",
       "genres": "Comedy, Drama",
       "providers": {
@@ -51536,7 +51644,7 @@
       "year": 2019,
       "vote_average": 6.862,
       "vote_count": 283,
-      "director": "Jon Garaño",
+      "director": "Aitor Arregi",
       "actors": "Antonio de la Torre, Belén Cuesta, Vicente Vergara",
       "genres": "Drama, History, Thriller",
       "providers": {
@@ -52023,7 +52131,7 @@
       "year": 2019,
       "vote_average": 6.553,
       "vote_count": 491,
-      "director": "Maxime Govare",
+      "director": "Cédric Le Gallo",
       "actors": "Nicolas Gob, Alban Lenoir, Geoffrey Couët",
       "genres": "Comedy",
       "providers": {
@@ -54801,7 +54909,7 @@
       "vote_count": 574,
       "director": "Kelly Reichardt",
       "actors": "John Magaro, Orion Lee, Toby Jones",
-      "genres": "Drama, History",
+      "genres": "Drama, History, Western",
       "providers": {
         "streaming": [
           {
@@ -56105,7 +56213,7 @@
       "year": 2020,
       "vote_average": 6.313,
       "vote_count": 254,
-      "director": "Frederik Louis Hviid",
+      "director": "Anders Ølholm",
       "actors": "Jacob Lohmann, Simon Sears, Tarek Zayat",
       "genres": "Action, Crime",
       "providers": {
@@ -57937,7 +58045,7 @@
       "year": 2020,
       "vote_average": 6.697,
       "vote_count": 625,
-      "director": "Damiano D'Innocenzo",
+      "director": "Fabio D'Innocenzo",
       "actors": "Elio Germano, Tommaso Di Cola, Giulietta Rebeggiani",
       "genres": "Drama",
       "providers": {
@@ -67998,7 +68106,7 @@
       "year": 2022,
       "vote_average": 6.357,
       "vote_count": 1369,
-      "director": "Tomasz Mandes",
+      "director": "Barbara Białowąs",
       "actors": "Anna-Maria Sieklucka, Michele Morrone, Simone Susinna",
       "genres": "Romance, Drama",
       "providers": {
@@ -71253,7 +71361,7 @@
       "year": 2022,
       "vote_average": 6.266,
       "vote_count": 295,
-      "director": "Declan Lawn",
+      "director": "Adam Patterson",
       "actors": "Gemma Arterton, James Norton, Marisa Abela",
       "genres": "Thriller, Drama",
       "providers": {
@@ -71871,7 +71979,7 @@
       "year": 2022,
       "vote_average": 6.826,
       "vote_count": 291,
-      "director": "Harry Kirby",
+      "director": "George Kirby",
       "actors": "Scott Adkins, Ray Stevenson, Perry Benson",
       "genres": "Action, Comedy, Crime",
       "providers": {
@@ -73258,7 +73366,7 @@
       "year": 2022,
       "vote_average": 6.289,
       "vote_count": 480,
-      "director": "Emmanuel Marre",
+      "director": "Julie Lecoustre",
       "actors": "Adèle Exarchopoulos, Alexandre Perrier, Mara Taquin",
       "genres": "Drama, Comedy",
       "providers": {
@@ -75320,7 +75428,7 @@
       "year": 2022,
       "vote_average": 7.25,
       "vote_count": 177,
-      "director": "Alexandre Jollien",
+      "director": "Bernard Campan",
       "actors": "Bernard Campan, Alexandre Jollien, Tiphaine Daviot",
       "genres": "Comedy, Drama",
       "providers": {
@@ -76423,7 +76531,7 @@
       "year": 2023,
       "vote_average": 7.348,
       "vote_count": 5162,
-      "director": "Jonathan Goldstein",
+      "director": "John Francis Daley",
       "actors": "Chris Pine, Michelle Rodriguez, Justice Smith",
       "genres": "Adventure, Fantasy, Comedy",
       "providers": {
@@ -77697,7 +77805,7 @@
       "year": 2023,
       "vote_average": 7.363,
       "vote_count": 1414,
-      "director": "Will Merrick",
+      "director": "Nicholas D. Johnson",
       "actors": "Storm Reid, Joaquim de Almeida, Ken Leung",
       "genres": "Drama, Mystery, Thriller",
       "providers": {
@@ -81117,7 +81225,7 @@
       "year": 2023,
       "vote_average": 6.725,
       "vote_count": 577,
-      "director": "Cary Solomon",
+      "director": "Chuck Konzelman",
       "actors": "Sean Patrick Flanery, Jordan Belfi, Tom Ohmer",
       "genres": "Horror, Drama",
       "providers": {
@@ -81781,7 +81889,7 @@
       "year": 2023,
       "vote_average": 7.003,
       "vote_count": 373,
-      "director": "Nicholas Fabiano",
+      "director": "Richard Alan Reid",
       "actors": "Lucy Hale, Grant Gustin, Jane Seymour",
       "genres": "Comedy, Romance",
       "providers": {
@@ -83091,7 +83199,7 @@
       "vote_count": 419,
       "director": "Caye Casas",
       "actors": "David Pareja, Estefanía de los Santos, Josep Maria Riera",
-      "genres": "Horror, Thriller, Drama, Comedy",
+      "genres": "Drama, Horror, Comedy",
       "providers": {
         "streaming": [
           {
@@ -85569,7 +85677,7 @@
       "year": 2023,
       "vote_average": 6.4,
       "vote_count": 166,
-      "director": "Marco Manetti",
+      "director": "Antonio Manetti",
       "actors": "Giacomo Gianniotti, Miriam Leone, Valerio Mastandrea",
       "genres": "Crime, Action, Mystery, Thriller",
       "providers": {
@@ -94756,7 +94864,7 @@
       "year": 2024,
       "vote_average": 6.842,
       "vote_count": 247,
-      "director": "Jean-Marie Larrieu",
+      "director": "Arnaud Larrieu",
       "actors": "Karim Leklou, Laetitia Dosch, Sara Giraudeau",
       "genres": "Comedy, Drama",
       "providers": {
@@ -95575,7 +95683,7 @@
       "year": 2024,
       "vote_average": 7.251,
       "vote_count": 193,
-      "director": "Maryam Moghaddam",
+      "director": "Behtash Sanaeeha",
       "actors": "Lily Farhadpour, Esmaeel Mehrabi, Mansoureh Ilkhani",
       "genres": "Drama, Comedy, Romance",
       "providers": {
@@ -95756,7 +95864,7 @@
       "year": 2024,
       "vote_average": 6.687,
       "vote_count": 155,
-      "director": "Yoann-Karl Whissell",
+      "director": "François Simard",
       "actors": "Turlough Convery, Benny O. Arthur, Jacqueline Moré",
       "genres": "Horror, Thriller, Action",
       "providers": {
@@ -96812,7 +96920,7 @@
       "year": 2024,
       "vote_average": 6.102,
       "vote_count": 137,
-      "director": "Antonio Piazza",
+      "director": "Fabio Grassadonia",
       "actors": "Toni Servillo, Elio Germano, Daniela Marra",
       "genres": "Crime, Drama, History",
       "providers": {
@@ -97282,7 +97390,7 @@
       "year": 2024,
       "vote_average": 6.443,
       "vote_count": 140,
-      "director": "Guel Arraes",
+      "director": "Flávia Lacerda",
       "actors": "Matheus Nachtergaele, Selton Mello, Taís Araújo",
       "genres": "Comedy, Drama",
       "providers": {
@@ -98168,7 +98276,7 @@
       "year": 2025,
       "vote_average": 7.022,
       "vote_count": 3370,
-      "director": "Adam Stein",
+      "director": "Zach Lipovsky",
       "actors": "Kaitlyn Santa Juana, Teo Briones, Rya Kihlstedt",
       "genres": "Horror, Mystery",
       "providers": {
@@ -101717,7 +101825,7 @@
       "year": 2025,
       "vote_average": 6.359,
       "vote_count": 295,
-      "director": "Ryan Fleck",
+      "director": "Anna Boden",
       "actors": "Jay Ellis, Pedro Pascal, Ben Mendelsohn",
       "genres": "Action, Crime, Comedy",
       "providers": {
@@ -102950,7 +103058,7 @@
       "year": 2025,
       "vote_average": 6.592,
       "vote_count": 146,
-      "director": "David Siegel",
+      "director": "Scott McGehee",
       "actors": "Naomi Watts, Bill Murray, Ann Dowd",
       "genres": "Comedy, Drama",
       "providers": {
@@ -106121,7 +106229,7 @@
       "year": 2025,
       "vote_average": 6.521,
       "vote_count": 73,
-      "director": "Luc Dardenne",
+      "director": "Jean-Pierre Dardenne",
       "actors": "Babette Verbeek, Elsa Houben, Janaïna Halloy Fokan",
       "genres": "Drama",
       "providers": {
@@ -107155,7 +107263,7 @@
       "year": 2025,
       "vote_average": 8.321,
       "vote_count": 78,
-      "director": "Fei Zhenxiang",
+      "director": "Guan Hu",
       "actors": "Zhu Yilong, Leo Wu, Ni Ni",
       "genres": "Drama, History, War",
       "providers": {
@@ -109186,7 +109294,7 @@
       "year": 2025,
       "vote_average": 6.529,
       "vote_count": 51,
-      "director": "Abhishek Kapur",
+      "director": "Sandeep Kewlani",
       "actors": "Veer Pahariya, Akshay Kumar, Nimrat Kaur",
       "genres": "Action, Thriller, War, History",
       "providers": {
@@ -110747,7 +110855,7 @@
       "year": 2026,
       "vote_average": 7.5,
       "vote_count": 179,
-      "director": "Eleanor Wilson",
+      "director": "Alex Huston Fischer",
       "actors": "Olivia Colman, Alexander Skarsgård, Peter Dinklage",
       "genres": "Romance, Fantasy, Comedy",
       "providers": {
@@ -116170,7 +116278,7 @@
       "year": 2026,
       "vote_average": 7.4,
       "vote_count": 324,
-      "director": "Daniel Kinnane",
+      "director": "Charles Kinnane",
       "actors": "Kevin James, Nicole Grimaudo, Kim Coates",
       "genres": "Romance, Comedy",
       "providers": {
@@ -118909,7 +119017,7 @@
       "year": 2026,
       "vote_average": 7.5,
       "vote_count": 49,
-      "director": "Lauriane Escaffre",
+      "director": "Yvo Muller",
       "actors": "Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
       "genres": "History, Drama",
       "providers": {
@@ -119850,7 +119958,7 @@
       "year": 2026,
       "vote_average": 6.326,
       "vote_count": 121,
-      "director": "Bruno Lavaine",
+      "director": "Nicolas Charlet",
       "actors": "Laurent Lafitte, Olga Kurylenko, Blanche Gardin",
       "genres": "Comedy",
       "providers": {
@@ -159508,7 +159616,12 @@
           "air_date": "2026-04-17",
           "name": "Love Is Love"
         },
-        "next_episode": null
+        "next_episode": {
+          "season": 6,
+          "episode": 1,
+          "air_date": "2027-03-05",
+          "name": "Episode 1"
+        }
       },
       "providers": {
         "streaming": [
@@ -163989,15 +164102,15 @@
         "in_production": true,
         "last_episode": {
           "season": 5,
-          "episode": 230,
-          "air_date": "2026-12-16",
-          "name": "Episode 230"
-        },
-        "next_episode": {
-          "season": 5,
           "episode": 231,
           "air_date": "2026-12-17",
           "name": "Episode 231"
+        },
+        "next_episode": {
+          "season": 5,
+          "episode": 232,
+          "air_date": "2026-12-18",
+          "name": "Episode 232"
         }
       },
       "providers": {
@@ -182653,15 +182766,15 @@
         "in_production": true,
         "last_episode": {
           "season": 1,
-          "episode": 8,
-          "air_date": "2026-12-10",
-          "name": "Under and Alone"
-        },
-        "next_episode": {
-          "season": 1,
           "episode": 9,
           "air_date": "2026-12-17",
           "name": "Reunion"
+        },
+        "next_episode": {
+          "season": 1,
+          "episode": 10,
+          "air_date": "2026-12-24",
+          "name": "Episode 10"
         }
       },
       "providers": {
@@ -182879,15 +182992,15 @@
         "in_production": true,
         "last_episode": {
           "season": 1,
-          "episode": 6,
-          "air_date": "2026-12-10",
-          "name": "I Know Who You Are"
-        },
-        "next_episode": {
-          "season": 1,
           "episode": 7,
           "air_date": "2026-12-17",
           "name": "You're One of Us, Maybe You Always Were"
+        },
+        "next_episode": {
+          "season": 1,
+          "episode": 8,
+          "air_date": "2026-12-24",
+          "name": "The Banks Must Pay"
         }
       },
       "providers": {
@@ -190561,13 +190674,13 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-17T22:01:32.809217",
+    "generated_at": "2026-12-18T03:56:46.442050",
     "start_date": "1990-01-01",
-    "end_date": "2026-12-17",
+    "end_date": "2026-12-18",
     "start_year": 1990,
     "start_month": 1,
-    "total_movies": 4682,
+    "total_movies": 4687,
     "total_tv": 1850,
-    "total_items": 6532
+    "total_items": 6537
   }
 }
