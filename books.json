@@ -1,6 +1,34 @@
 {
  "books": [
   {
+   "id": "OL45345337W",
+   "title": "Heartstopper Volume 6",
+   "title_short": "Heartstopper Volume 6",
+   "subtitle": null,
+   "title_original": null,
+   "author": "Alice Oseman",
+   "author_key": "OL7614645A",
+   "overview": "The Goodreads Choice Awards is a yearly award program, first launched on Goodreads in 2009.\nWinners are determined by users voting on books that Goodreads has nominated or books of their choosing, released in the given year. Most books that Goodreads nominates are from verified Goodreads authors. The final voting round collects the top 10 books from 20 different categories.",
+   "desc_checked": 2026,
+   "cover_id": 15772147,
+   "year": 2026,
+   "release_date": "2026-07-02",
+   "rating": 3.67,
+   "ratings_count": 3,
+   "readers": 25,
+   "want_to_read": 22,
+   "already_read": 3,
+   "pages": null,
+   "editions": 2,
+   "genres": "Graphic Novels & Comics",
+   "subjects_full": [
+    "LGBTQ graphic novels"
+   ],
+   "type": "fiction",
+   "ebook": "no_ebook",
+   "ia": null
+  },
+  {
    "id": "OL45181199W",
    "title": "Vanishing Culture: A Report on Our Fragile Cultural Record",
    "title_short": "Vanishing Culture",
@@ -71088,11 +71116,11 @@
   }
  ],
  "metadata": {
-  "generated_at": "2026-12-19T16:48:23.644021",
+  "generated_at": "2026-12-19T21:11:49.720558",
   "start_year": 1990,
   "end_year": 2026,
-  "total_books": 1619,
-  "fiction": 1369,
+  "total_books": 1620,
+  "fiction": 1370,
   "nonfiction": 250,
   "source": "Open Library (openlibrary.org) + Wikipedia for missing descriptions"
  }
