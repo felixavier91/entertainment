@@ -2849,7 +2849,7 @@
       "year": 2000,
       "vote_average": 7.646,
       "vote_count": 1761,
-      "director": "Giacomo Poretti",
+      "director": "Aldo Baglio",
       "actors": "Aldo Baglio, Giovanni Storti, Giacomo Poretti",
       "genres": "Comedy",
       "providers": {
@@ -6885,7 +6885,7 @@
       "year": 2006,
       "vote_average": 7.691,
       "vote_count": 8322,
-      "director": "Valerie Faris",
+      "director": "Jonathan Dayton",
       "actors": "Greg Kinnear, Toni Collette, Steve Carell",
       "genres": "Comedy, Drama",
       "providers": {
@@ -11319,7 +11319,7 @@
       "year": 2009,
       "vote_average": 7.5,
       "vote_count": 767,
-      "director": "Kevin Hooks",
+      "director": "Brad Turner",
       "actors": "Wentworth Miller, Sarah Wayne Callies, Dominic Purcell",
       "genres": "Action, Drama, Thriller",
       "providers": {
@@ -12715,7 +12715,7 @@
       "year": 2010,
       "vote_average": 7.305,
       "vote_count": 6096,
-      "director": "Ethan Coen",
+      "director": "Joel Coen",
       "actors": "Jeff Bridges, Hailee Steinfeld, Matt Damon",
       "genres": "Drama, Adventure, Western",
       "providers": {
@@ -16149,7 +16149,7 @@
       "year": 2011,
       "vote_average": 7.06,
       "vote_count": 487,
-      "director": "Jean-Pierre Dardenne",
+      "director": "Luc Dardenne",
       "actors": "Cécile de France, Thomas Doret, Jérémie Renier",
       "genres": "Drama",
       "providers": {
@@ -17481,7 +17481,7 @@
       "year": 2012,
       "vote_average": 7.108,
       "vote_count": 1894,
-      "director": "Valerie Faris",
+      "director": "Jonathan Dayton",
       "actors": "Paul Dano, Zoe Kazan, Chris Messina",
       "genres": "Comedy, Romance, Fantasy, Drama",
       "providers": {
@@ -17969,108 +17969,14 @@
       "type": "movie"
     },
     {
-      "id": 82684,
-      "title": "Chasing Mavericks",
-      "overview": "Surfer Jay Moriarity sets out to ride the Northern California break known as Mavericks.",
-      "poster_path": "/7wxJmFqTMcdE05sfWedB6458US1.jpg",
-      "release_date": "2012-10-25",
-      "year": 2012,
-      "vote_average": 6.984,
-      "vote_count": 621,
-      "director": "Curtis Hanson",
-      "actors": "Gerard Butler, Jonny Weston, Elisabeth Shue",
-      "genres": "Drama",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Cinemax Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
-          },
-          {
-            "name": "Cinemax Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/eArBCdklkA9DKiESboGkyv3rVQ7.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 84175,
-      "title": "Beasts of the Southern Wild",
-      "overview": "Hushpuppy, an intrepid six-year-old girl, lives with her father, Wink, in 'the Bathtub', a southern Delta community at the edge of the world. Wink’s tough love prepares her for the unraveling of the universe—for a time when he’s no longer there to protect her. When Wink contracts a mysterious illness, nature flies out of whack—temperatures rise and the ice caps melt, unleashing an army of prehistoric creatures called aurochs. With the waters rising, the aurochs coming, and Wink’s health fading, Hushpuppy goes in search of her lost mother.",
-      "poster_path": "/nQJmWekGYlXhezGUb21xFfEfwhH.jpg",
-      "release_date": "2012-06-29",
-      "year": 2012,
-      "vote_average": 6.849,
-      "vote_count": 1208,
-      "director": "Benh Zeitlin",
-      "actors": "Quvenzhané Wallis, Dwight Henry, Levy Easterly",
-      "genres": "Drama, Fantasy, Adventure",
-      "providers": {
-        "streaming": [
-          {
-            "name": "HBO Max Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-          },
-          {
-            "name": "Cinemax Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
-          },
-          {
-            "name": "Cinemax Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/eArBCdklkA9DKiESboGkyv3rVQ7.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 67660,
-      "title": "Think Like a Man",
-      "overview": "The balance of power in four couples’ relationships is upset when the women start using the advice in Steve Harvey’s book, Act Like A Lady, Think Like A Man, to get more of what they want from their men. When the men realize that the women have gotten a hold of their relationship “playbook,” they decide that the best defense is a good offense and come up with a plan to use this information to their advantage.",
-      "poster_path": "/kfIrKVPDzXJDBzPnFEuoatlaZPW.jpg",
-      "release_date": "2012-04-20",
-      "year": 2012,
-      "vote_average": 6.8,
-      "vote_count": 933,
-      "director": "Tim Story",
-      "actors": "Michael Ealy, Jerry Ferrara, Meagan Good",
-      "genres": "Comedy, Romance",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
-          },
-          {
-            "name": "Paramount Plus Essential",
-            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-          },
-          {
-            "name": "Paramount+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
-          },
-          {
-            "name": "Paramount+ Roku Premium Channel",
-            "logo": "https://image.tmdb.org/t/p/original/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
-          },
-          {
-            "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
       "id": 74306,
       "title": "God Bless America",
       "overview": "Fed up with the cruelty and stupidity of American culture, an unlikely duo goes on a killing spree, killing reality TV stars, bigots and others they find repugnant.",
       "poster_path": "/jEyiGve8BLOCvi8R2tL8H52aLp4.jpg",
       "release_date": "2012-05-11",
       "year": 2012,
-      "vote_average": 6.977,
-      "vote_count": 1143,
+      "vote_average": 6.98,
+      "vote_count": 1144,
       "director": "Bobcat Goldthwait",
       "actors": "Joel Murray, Tara Lynne Barr, Melinda Page Hamilton",
       "genres": "Comedy, Drama, Crime",
@@ -18097,119 +18003,94 @@
       "type": "movie"
     },
     {
-      "id": 127501,
-      "title": "Barfi!",
-      "overview": "The heartwarming tale of Barfi, a charming deaf-mute young man from 1970s Darjeeling, and two unalike women who can't help but fall for him.",
-      "poster_path": "/8lVuWmArvr41CvyvpgI3elD5iB1.jpg",
-      "release_date": "2012-09-13",
+      "id": 101731,
+      "title": "The Magic of Belle Isle",
+      "overview": "In an effort to tap into his original talent, a wheelchair-bound author moves to a rural town, where he befriends a single mother and her three kids, who help reignite his passion for writing.",
+      "poster_path": "/imoZLjmCnfG4f69Dq0f2Zsr9XOR.jpg",
+      "release_date": "2012-07-06",
       "year": 2012,
-      "vote_average": 7.626,
-      "vote_count": 412,
-      "director": "Anurag Basu",
-      "actors": "Ranbir Kapoor, Priyanka Chopra Jonas, Ileana D'Cruz",
-      "genres": "Drama, Romance, Comedy",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 110160,
-      "title": "Laurence Anyways",
-      "overview": "The story of an impossible love between a woman named Fred and a transgender woman named Laurence who reveals her inner desire to become her true self.",
-      "poster_path": "/d8BpJ9qOQE7VFFqaV1XDdGfMsP7.jpg",
-      "release_date": "2012-05-18",
-      "year": 2012,
-      "vote_average": 7.6,
-      "vote_count": 933,
-      "director": "Xavier Dolan",
-      "actors": "Melvil Poupaud, Suzanne Clément, Nathalie Baye",
-      "genres": "Drama, Romance",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 110398,
-      "title": "No",
-      "overview": "In 1988, Chilean military dictator Augusto Pinochet, due to international pressure, is forced to call a plebiscite on his presidency. The country will vote ‘Yes’ or ‘No’ to Pinochet extending his rule for another eight years. Opposition leaders for the ‘No’ vote persuade a brash young advertising executive, René Saavedra, to spearhead their campaign. Against all odds, with scant resources and while under scrutiny by the despot’s minions, Saavedra and his team devise an audacious plan to win the election and set Chile free.",
-      "poster_path": "/Aqp4PH27zI4Uqqag41y2gXwmXma.jpg",
-      "release_date": "2012-08-09",
-      "year": 2012,
-      "vote_average": 7.2,
-      "vote_count": 503,
-      "director": "Pablo Larraín",
-      "actors": "Gael García Bernal, Alfredo Castro, Néstor Cantillana",
-      "genres": "Drama, History",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 137182,
-      "title": "The Broken Circle Breakdown",
-      "overview": "The loss of their young daughter threatens to destroy the love and faith of two married musicians.",
-      "poster_path": "/pK6rj84KasaoiczKhEQCyuNOit5.jpg",
-      "release_date": "2012-10-09",
-      "year": 2012,
-      "vote_average": 7.675,
-      "vote_count": 1177,
-      "director": "Felix van Groeningen",
-      "actors": "Veerle Baetens, Johan Heldenbergh, Nell Cattrysse",
-      "genres": "Drama",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 90369,
-      "title": "Now Is Good",
-      "overview": "A girl dying of leukemia compiles a list of things she'd like to do before passing away. Topping the list is her desire to lose her virginity.",
-      "poster_path": "/oOBHF6qWtMkzwpnrLDTKJPAb3zH.jpg",
-      "release_date": "2012-09-19",
-      "year": 2012,
-      "vote_average": 7.305,
-      "vote_count": 1132,
-      "director": "Ol Parker",
-      "actors": "Dakota Fanning, Jeremy Irvine, Kaya Scodelario",
-      "genres": "Drama, Romance",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 121642,
-      "title": "Twice Born",
-      "overview": "Full-throttle melodrama about an ill-starred romance set against the backdrop of the siege of Sarajevo. A mother brings her teenage son to Sarajevo, where his father died in the Bosnian conflict years ago.",
-      "poster_path": "/uQ0ERG8dy3kHVP8aVlDFv448Gc7.jpg",
-      "release_date": "2012-09-13",
-      "year": 2012,
-      "vote_average": 7.239,
-      "vote_count": 486,
-      "director": "Sergio Castellitto",
-      "actors": "Penélope Cruz, Emile Hirsch, Adnan Hasković",
-      "genres": "Drama, Romance, War",
+      "vote_average": 6.9,
+      "vote_count": 481,
+      "director": "Rob Reiner",
+      "actors": "Morgan Freeman, Virginia Madsen, Madeline Carroll",
+      "genres": "Drama, Comedy",
       "providers": {
         "streaming": [
           {
-            "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
           },
           {
-            "name": "Lionsgate+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           },
           {
-            "name": "Amazon Prime Video with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
           },
           {
-            "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+            "name": "Magnolia Selects Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/jGDWtSHBVsAAwJbLONwxR0SquXf.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 84175,
+      "title": "Beasts of the Southern Wild",
+      "overview": "Hushpuppy, an intrepid six-year-old girl, lives with her father, Wink, in 'the Bathtub', a southern Delta community at the edge of the world. Wink’s tough love prepares her for the unraveling of the universe—for a time when he’s no longer there to protect her. When Wink contracts a mysterious illness, nature flies out of whack—temperatures rise and the ice caps melt, unleashing an army of prehistoric creatures called aurochs. With the waters rising, the aurochs coming, and Wink’s health fading, Hushpuppy goes in search of her lost mother.",
+      "poster_path": "/nQJmWekGYlXhezGUb21xFfEfwhH.jpg",
+      "release_date": "2012-06-29",
+      "year": 2012,
+      "vote_average": 6.849,
+      "vote_count": 1209,
+      "director": "Benh Zeitlin",
+      "actors": "Quvenzhané Wallis, Dwight Henry, Levy Easterly",
+      "genres": "Drama, Fantasy, Adventure",
+      "providers": {
+        "streaming": [
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          },
+          {
+            "name": "Cinemax Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
+          },
+          {
+            "name": "Cinemax Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/eArBCdklkA9DKiESboGkyv3rVQ7.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 103747,
+      "title": "The Angels' Share",
+      "overview": "Robbie is a Glasgow boy locked in a family feud who just wants a way out. On community service, he meets Rhino, Albert and Mo. Little did Robbie imagine that turning to drink might change their lives, leading them to the distilleries of the Scottish Highlands and the biggest gamble of his life.",
+      "poster_path": "/bt9kJ8gwTMaDcmL0INlJYIZ887t.jpg",
+      "release_date": "2012-06-01",
+      "year": 2012,
+      "vote_average": 6.937,
+      "vote_count": 659,
+      "director": "Ken Loach",
+      "actors": "Paul Brannigan, Siobhan Reilly, John Henshaw",
+      "genres": "Drama, Comedy",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+          },
+          {
+            "name": "AMC+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+          },
+          {
+            "name": "Sundance Now",
+            "logo": "https://image.tmdb.org/t/p/original/uSoP5JLrUjHWDFikg9EJKcm7IvQ.png"
           }
         ]
       },
@@ -18260,17 +18141,183 @@
       "type": "movie"
     },
     {
-      "id": 112198,
-      "title": "What's in a Name",
-      "overview": "Vincent, a wealthy real estate agent, is invited to dinner by his sister Elizabeth and her husband Peter, both professors in Paris. Claude, a childhood friend and trombonist in a symphony orchestra, is also present. Vincent brings news from the prenatal examination of his and his wife Anna's unborn son.  The name chosen by the soon-to-be parents strongly offends the others for many reasons. The dispute between the guests quickly escalates and before long the resurgence of old grudges and hidden secrets is unavoidable...",
-      "poster_path": "/5xKkDkv506CiSp99SxmHLsnaoFs.jpg",
-      "release_date": "2012-04-25",
+      "id": 67660,
+      "title": "Think Like a Man",
+      "overview": "The balance of power in four couples’ relationships is upset when the women start using the advice in Steve Harvey’s book, Act Like A Lady, Think Like A Man, to get more of what they want from their men. When the men realize that the women have gotten a hold of their relationship “playbook,” they decide that the best defense is a good offense and come up with a plan to use this information to their advantage.",
+      "poster_path": "/kfIrKVPDzXJDBzPnFEuoatlaZPW.jpg",
+      "release_date": "2012-04-20",
       "year": 2012,
-      "vote_average": 7.325,
-      "vote_count": 1850,
-      "director": "Alexandre de La Patellière",
-      "actors": "Patrick Bruel, Valérie Benguigui, Charles Berling",
-      "genres": "Comedy",
+      "vote_average": 6.8,
+      "vote_count": 933,
+      "director": "Tim Story",
+      "actors": "Michael Ealy, Jerry Ferrara, Meagan Good",
+      "genres": "Comedy, Romance",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Paramount Plus Premium",
+            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+          },
+          {
+            "name": "Paramount Plus Essential",
+            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
+            "name": "Paramount+ Roku Premium Channel",
+            "logo": "https://image.tmdb.org/t/p/original/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+          },
+          {
+            "name": "Starz Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 127501,
+      "title": "Barfi!",
+      "overview": "The heartwarming tale of Barfi, a charming deaf-mute young man from 1970s Darjeeling, and two unalike women who can't help but fall for him.",
+      "poster_path": "/8lVuWmArvr41CvyvpgI3elD5iB1.jpg",
+      "release_date": "2012-09-13",
+      "year": 2012,
+      "vote_average": 7.626,
+      "vote_count": 412,
+      "director": "Anurag Basu",
+      "actors": "Ranbir Kapoor, Priyanka Chopra Jonas, Ileana D'Cruz",
+      "genres": "Drama, Romance, Comedy",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 110160,
+      "title": "Laurence Anyways",
+      "overview": "The story of an impossible love between a woman named Fred and a transgender woman named Laurence who reveals her inner desire to become her true self.",
+      "poster_path": "/d8BpJ9qOQE7VFFqaV1XDdGfMsP7.jpg",
+      "release_date": "2012-05-18",
+      "year": 2012,
+      "vote_average": 7.6,
+      "vote_count": 933,
+      "director": "Xavier Dolan",
+      "actors": "Melvil Poupaud, Suzanne Clément, Nathalie Baye",
+      "genres": "Drama, Romance",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 90369,
+      "title": "Now Is Good",
+      "overview": "A girl dying of leukemia compiles a list of things she'd like to do before passing away. Topping the list is her desire to lose her virginity.",
+      "poster_path": "/oOBHF6qWtMkzwpnrLDTKJPAb3zH.jpg",
+      "release_date": "2012-09-19",
+      "year": 2012,
+      "vote_average": 7.305,
+      "vote_count": 1132,
+      "director": "Ol Parker",
+      "actors": "Dakota Fanning, Jeremy Irvine, Kaya Scodelario",
+      "genres": "Drama, Romance",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 82684,
+      "title": "Chasing Mavericks",
+      "overview": "Surfer Jay Moriarity sets out to ride the Northern California break known as Mavericks.",
+      "poster_path": "/7wxJmFqTMcdE05sfWedB6458US1.jpg",
+      "release_date": "2012-10-25",
+      "year": 2012,
+      "vote_average": 6.984,
+      "vote_count": 622,
+      "director": "Michael Apted",
+      "actors": "Gerard Butler, Jonny Weston, Elisabeth Shue",
+      "genres": "Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Cinemax Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
+          },
+          {
+            "name": "Cinemax Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/eArBCdklkA9DKiESboGkyv3rVQ7.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 137182,
+      "title": "The Broken Circle Breakdown",
+      "overview": "The loss of their young daughter threatens to destroy the love and faith of two married musicians.",
+      "poster_path": "/pK6rj84KasaoiczKhEQCyuNOit5.jpg",
+      "release_date": "2012-10-09",
+      "year": 2012,
+      "vote_average": 7.675,
+      "vote_count": 1177,
+      "director": "Felix van Groeningen",
+      "actors": "Veerle Baetens, Johan Heldenbergh, Nell Cattrysse",
+      "genres": "Drama",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 121642,
+      "title": "Twice Born",
+      "overview": "Full-throttle melodrama about an ill-starred romance set against the backdrop of the siege of Sarajevo. A mother brings her teenage son to Sarajevo, where his father died in the Bosnian conflict years ago.",
+      "poster_path": "/uQ0ERG8dy3kHVP8aVlDFv448Gc7.jpg",
+      "release_date": "2012-09-13",
+      "year": 2012,
+      "vote_average": 7.238,
+      "vote_count": 487,
+      "director": "Sergio Castellitto",
+      "actors": "Penélope Cruz, Emile Hirsch, Adnan Hasković",
+      "genres": "Drama, Romance, War",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Lionsgate+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          },
+          {
+            "name": "Starz Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 110398,
+      "title": "No",
+      "overview": "In 1988, Chilean military dictator Augusto Pinochet, due to international pressure, is forced to call a plebiscite on his presidency. The country will vote ‘Yes’ or ‘No’ to Pinochet extending his rule for another eight years. Opposition leaders for the ‘No’ vote persuade a brash young advertising executive, René Saavedra, to spearhead their campaign. Against all odds, with scant resources and while under scrutiny by the despot’s minions, Saavedra and his team devise an audacious plan to win the election and set Chile free.",
+      "poster_path": "/Aqp4PH27zI4Uqqag41y2gXwmXma.jpg",
+      "release_date": "2012-08-09",
+      "year": 2012,
+      "vote_average": 7.2,
+      "vote_count": 503,
+      "director": "Pablo Larraín",
+      "actors": "Gael García Bernal, Alfredo Castro, Néstor Cantillana",
+      "genres": "Drama, History",
       "providers": {
         "streaming": []
       },
@@ -18288,6 +18335,23 @@
       "director": "Sujoy Ghosh",
       "actors": "Vidya Balan, Parambrata Chatterjee, Saswata Chatterjee",
       "genres": "Mystery, Thriller",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 112198,
+      "title": "What's in a Name",
+      "overview": "Vincent, a wealthy real estate agent, is invited to dinner by his sister Elizabeth and her husband Peter, both professors in Paris. Claude, a childhood friend and trombonist in a symphony orchestra, is also present. Vincent brings news from the prenatal examination of his and his wife Anna's unborn son.  The name chosen by the soon-to-be parents strongly offends the others for many reasons. The dispute between the guests quickly escalates and before long the resurgence of old grudges and hidden secrets is unavoidable...",
+      "poster_path": "/5xKkDkv506CiSp99SxmHLsnaoFs.jpg",
+      "release_date": "2012-04-25",
+      "year": 2012,
+      "vote_average": 7.3,
+      "vote_count": 1850,
+      "director": "Alexandre de La Patellière",
+      "actors": "Patrick Bruel, Valérie Benguigui, Charles Berling",
+      "genres": "Comedy",
       "providers": {
         "streaming": []
       },
@@ -22816,7 +22880,7 @@
       "year": 2014,
       "vote_average": 7.461,
       "vote_count": 3413,
-      "director": "Richard Glatzer",
+      "director": "Wash Westmoreland",
       "actors": "Julianne Moore, Kate Bosworth, Shane McRae",
       "genres": "Drama",
       "providers": {
@@ -23280,7 +23344,7 @@
       "year": 2014,
       "vote_average": 6.65,
       "vote_count": 603,
-      "director": "Andy Hamilton",
+      "director": "Guy Jenkin",
       "actors": "Rosamund Pike, David Tennant, Billy Connolly",
       "genres": "Comedy",
       "providers": {
@@ -23580,7 +23644,7 @@
       "year": 2014,
       "vote_average": 6.801,
       "vote_count": 2066,
-      "director": "Nicolas Benamou",
+      "director": "Philippe Lacheau",
       "actors": "Philippe Lacheau, Alice David, Vincent Desagnat",
       "genres": "Comedy",
       "providers": {
@@ -23894,7 +23958,7 @@
       "year": 2014,
       "vote_average": 6.608,
       "vote_count": 852,
-      "director": "Justin Benson",
+      "director": "Aaron Moorhead",
       "actors": "Lou Taylor Pucci, Nadia Hilker, Nick Nevern",
       "genres": "Horror, Romance, Science Fiction",
       "providers": {
@@ -32635,7 +32699,7 @@
       "year": 2016,
       "vote_average": 7.252,
       "vote_count": 305,
-      "director": "Mariano Cohn",
+      "director": "Gastón Duprat",
       "actors": "Oscar Martínez, Dady Brieva, Andrea Frigerio",
       "genres": "Comedy, Drama",
       "providers": {
@@ -38366,7 +38430,7 @@
       "year": 2018,
       "vote_average": 8.246,
       "vote_count": 33742,
-      "director": "Anthony Russo",
+      "director": "Joe Russo",
       "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genres": "Adventure, Action, Science Fiction",
       "providers": {
@@ -44052,19 +44116,24 @@
       "type": "movie"
     },
     {
-      "id": 466532,
-      "title": "Clara",
-      "overview": "An astronomer becomes obsessed with searching the cosmos for signs of life beyond Earth which leads to a shocking discovery.",
-      "poster_path": "/uaWAjD4y64qkvGzgNNj9vDrjX2l.jpg",
-      "release_date": "2018-11-30",
+      "id": 500006,
+      "title": "Utøya: July 22",
+      "overview": "A teenage girl fights for survival and to locate her young sister during the 2011 terrorist attack at a political summer camp on the Norwegian island of Utøya.",
+      "poster_path": "/bpa91Opnvl4XxUCycyNGvhwRWqC.jpg",
+      "release_date": "2018-03-09",
       "year": 2018,
-      "vote_average": 7.373,
-      "vote_count": 245,
-      "director": "Akash Sherman",
-      "actors": "Patrick J. Adams, Troian Bellisario, Kristen Hager",
-      "genres": "Science Fiction, Drama, Romance",
+      "vote_average": 7.1,
+      "vote_count": 474,
+      "director": "Erik Poppe",
+      "actors": "Andrea Berntzen, Aleksander Holmen, Brede Fristad",
+      "genres": "History, Drama",
       "providers": {
-        "streaming": []
+        "streaming": [
+          {
+            "name": "Viaplay Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/eP8ouMk5uIDebPWNto76rNstMqE.png"
+          }
+        ]
       },
       "type": "movie"
     },
@@ -44085,6 +44154,83 @@
           {
             "name": "Pure Flix",
             "logo": "https://image.tmdb.org/t/p/original/qAccuffS0YOegynkbRchQeBrw7W.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 489763,
+      "title": "The Keeper",
+      "overview": "The story of a man whose love for football, for England and for the love of his life, Margaret, saw him rise from Nazi 'villain' to British hero. Bert Trautmann, the German goalkeeper won over even his harshest opponents by winning the FA Cup Final for Manchester City in 1956 - playing on with a broken neck to secure victory.",
+      "poster_path": "/nNPsc5USXEr90FoFaXXljaC1O3r.jpg",
+      "release_date": "2018-12-05",
+      "year": 2018,
+      "vote_average": 7.4,
+      "vote_count": 246,
+      "director": "Marcus H. Rosenmüller",
+      "actors": "David Kross, Freya Mavor, John Henshaw",
+      "genres": "Drama, War, History",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Chai Flicks",
+            "logo": "https://image.tmdb.org/t/p/original/b1cu4YuZF6xRagXjCjVeZBbnSD2.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          },
+          {
+            "name": "Strand Releasing Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/ugFLagb0elt6ssH89oY85UxXd4d.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 460059,
+      "title": "Burn Out",
+      "overview": "Tony, a promising young motorcycle racer, is forced to do perilous drug runs to save the mother of his child from a dangerous mobster.",
+      "poster_path": "/3LeFOvzjZuIC7cQiXDeSIy1ym7a.jpg",
+      "release_date": "2018-01-03",
+      "year": 2018,
+      "vote_average": 6.708,
+      "vote_count": 480,
+      "director": "Yann Gozlan",
+      "actors": "François Civil, Olivier Rabourdin, Manon Azem",
+      "genres": "Action, Thriller, Crime",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 511785,
+      "title": "Alex Strangelove",
+      "overview": "Alex Truelove is on a quest to lose his virginity, an event eagerly awaited by his patient girlfriend and cheered on with welcome advice by his rowdy friends. But Alex, a super gregarious dude, is oddly unmotivated. A magical house party throws Alex into the presence of Elliot, a hunky college guy, who pegs Alex as gay and flirts hard. Alex is taken aback but after a series of setbacks on the girlfriend front he takes the plunge and learns some interesting new facts about himself.",
+      "poster_path": "/6OemqmvthXswt5KFmtXBCMMloJ4.jpg",
+      "release_date": "2018-04-16",
+      "year": 2018,
+      "vote_average": 6.558,
+      "vote_count": 1608,
+      "director": "Craig Johnson",
+      "actors": "Daniel Doheny, Madeline Weinstein, Antonio Marziale",
+      "genres": "Comedy, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
           }
         ]
       },
@@ -44125,36 +44271,191 @@
       "type": "movie"
     },
     {
-      "id": 504603,
-      "title": "The World Is Yours",
-      "overview": "To escape his life of crime, a Paris drug dealer takes on one last job involving Spain, unhinged gangsters, his longtime crush and his scheming mother.",
-      "poster_path": "/b8l0pdMuVgqIYXBvNUr4TXdpmFj.jpg",
-      "release_date": "2018-08-15",
+      "id": 515916,
+      "title": "Girl",
+      "overview": "A promising teenage dancer enrolls at a prestigious ballet school while grappling with her gender dysphoria.",
+      "poster_path": "/a6WKjZ1eHrKV8u1DYqjW4yUPuC.jpg",
+      "release_date": "2018-09-18",
       "year": 2018,
-      "vote_average": 6.689,
-      "vote_count": 455,
-      "director": "Romain Gavras",
-      "actors": "Karim Leklou, Isabelle Adjani, Vincent Cassel",
-      "genres": "Comedy, Crime",
+      "vote_average": 7.137,
+      "vote_count": 793,
+      "director": "Lukas Dhont",
+      "actors": "Victor Polster, Arieh Worthalter, Oliver Bodart",
+      "genres": "Drama",
       "providers": {
         "streaming": [
           {
-            "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
           },
           {
-            "name": "MUBI",
-            "logo": "https://image.tmdb.org/t/p/original/k7iSlvgWzZuO4zU5PcBjhABMuia.png"
-          },
-          {
-            "name": "MUBI Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/w1hl8HszsPf5aAGT0mVY0O6LYP4.png"
-          },
-          {
-            "name": "Amazon Prime Video with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
           }
         ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 489418,
+      "title": "In Safe Hands",
+      "overview": "Théo is given up for adoption by his biological mother on the very day he is born. After this anonymous birth, the mother has two months to change her mind… Or not. The child welfare services and adoption service spring into action… The former have to take care of the baby and support it during this limbo-like time, this period of uncertainty, while the latter must find a woman to become his adoptive mother. She is called Alice, and she has spent the last ten years fighting to have a child.",
+      "poster_path": "/andgp8cnHZPAwx3zPUDaZ0pn6Go.jpg",
+      "release_date": "2018-12-05",
+      "year": 2018,
+      "vote_average": 7.421,
+      "vote_count": 547,
+      "director": "Jeanne Herry",
+      "actors": "Sandrine Kiberlain, Gilles Lellouche, Élodie Bouchez",
+      "genres": "Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+          },
+          {
+            "name": "Fandor",
+            "logo": "https://image.tmdb.org/t/p/original/vR0RxwoqbM0ZP10LR3uT6rpuamc.png"
+          },
+          {
+            "name": "Fandor Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/pqV8nzIxmOKVDsDrQ5wCPYuSM5P.png"
+          },
+          {
+            "name": "France Channel Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/gLOsC3f7mrM7tc7VFxrlxXOk3oq.png"
+          },
+          {
+            "name": "Cineverse Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/mkikn40hHk3K3Xis19dnzyRnHBB.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 541660,
+      "title": "Loro",
+      "overview": "Internationally released Director's Cut of \"Loro 1\" and \"Loro 2\", which were released separately as two movies in Italy. The film talks about the group of businessmen and politicians – the Loro (Them) from the title – who live and act near to media tycoon and politician Silvio Berlusconi in the years between 2006 and 2009.",
+      "poster_path": "/yAogxeovs5HpzhD4UbrDsSybtp7.jpg",
+      "release_date": "2018-09-13",
+      "year": 2018,
+      "vote_average": 6.697,
+      "vote_count": 365,
+      "director": "Paolo Sorrentino",
+      "actors": "Toni Servillo, Elena Sofia Ricci, Riccardo Scamarcio",
+      "genres": "Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+          },
+          {
+            "name": "AMC+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+          },
+          {
+            "name": "Sundance Now",
+            "logo": "https://image.tmdb.org/t/p/original/uSoP5JLrUjHWDFikg9EJKcm7IvQ.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 544510,
+      "title": "Cyrano, My Love",
+      "overview": "Paris, France, December 1897. The young playwright Edmond Rostand feels like a failure. Inspiration has abandoned him. Married and father of two children, desperate and penniless, he persuades the great actor Constant Coquelin to perform the main role in his new play. But there is a problem: Coquelin wants to premiere it at Christmas and Edmond has not written a single word.",
+      "poster_path": "/9Y1VxSfJdu8fqQqgX0x6OObxvUw.jpg",
+      "release_date": "2018-11-10",
+      "year": 2018,
+      "vote_average": 7.4,
+      "vote_count": 542,
+      "director": "Alexis Michalik",
+      "actors": "Thomas Solivérès, Olivier Gourmet, Mathilde Seigner",
+      "genres": "Comedy, History",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Lionsgate+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 518764,
+      "title": "Animal World",
+      "overview": "Backed into a corner by mounting debts, a youth agrees to submit himself to a high stakes game of chance in international waters aboard a disused warship.",
+      "poster_path": "/kxc25B05Gq4CbCoWbyTFf9iF0wn.jpg",
+      "release_date": "2018-06-29",
+      "year": 2018,
+      "vote_average": 6.982,
+      "vote_count": 278,
+      "director": "Han Yan",
+      "actors": "Li Yifeng, Michael Douglas, Zhou Dongyu",
+      "genres": "Action, Adventure, Thriller, Science Fiction",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 453278,
+      "title": "The Rider",
+      "overview": "Once a rising star of the rodeo circuit, and a gifted horse trainer, young cowboy Brady is warned that his riding days are over after a horse crushed his skull at a rodeo. In an attempt to regain control of his own fate, Brady undertakes a search for a new identity and what it means to be a man in the heartland of the United States.",
+      "poster_path": "/cFsrA0Is5xode2INrPj1VJcQ18n.jpg",
+      "release_date": "2018-03-28",
+      "year": 2018,
+      "vote_average": 7.255,
+      "vote_count": 591,
+      "director": "Chloé Zhao",
+      "actors": "Brady Jandreau, Tim Jandreau, Lilly Jandreau",
+      "genres": "Drama, Western",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 478159,
+      "title": "Patrick",
+      "overview": "A woman's chaotic life becomes more complicated when she inherits her grandmother's dog.",
+      "poster_path": "/zzo0rfLxgcbUPfjT3yjBYioFpv9.jpg",
+      "release_date": "2018-06-29",
+      "year": 2018,
+      "vote_average": 6.729,
+      "vote_count": 269,
+      "director": "Mandie Fletcher",
+      "actors": "Beattie Edmondson, Ed Skrein, Tom Bennett",
+      "genres": "Family, Comedy",
+      "providers": {
+        "streaming": [
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 484747,
+      "title": "Little Tickles",
+      "overview": "Odette is a 8-yr-old girl who loves to dance and draw. Once she has become an adult, Odette realizes she was abused, and immerses herself body and soul in her career as a dancer while trying to deal with her past.",
+      "poster_path": "/yDEbvbal7kmap5oxyekJ05EsNdi.jpg",
+      "release_date": "2018-11-14",
+      "year": 2018,
+      "vote_average": 7.372,
+      "vote_count": 392,
+      "director": "Andréa Bescond",
+      "actors": "Andréa Bescond, Karin Viard, Clovis Cornillac",
+      "genres": "Drama, Comedy",
+      "providers": {
+        "streaming": []
       },
       "type": "movie"
     },
@@ -44229,93 +44530,16 @@
       "type": "movie"
     },
     {
-      "id": 454693,
-      "title": "The Silent Revolution",
-      "overview": "In 1956 Stalinstadt, East Germany, during the Hungarian uprising against Soviets is taking place, local teenagers perform a seemingly harmless act that causes unexpected consequences.",
-      "poster_path": "/yiir3WyRQaGY8HULN5lQlSf8qSI.jpg",
-      "release_date": "2018-03-01",
+      "id": 299782,
+      "title": "The Other Side of the Wind",
+      "overview": "At a media-swamped party to celebrate his seventieth birthday and screen his avant-garde film-in-progress, a legendary but jaded Hollywood director is faced both with voracious fans and unsettling questions about what became of his lead actor.",
+      "poster_path": "/pFeWBVcCehkdr1BvXaVrepGUJQK.jpg",
+      "release_date": "2018-11-02",
       "year": 2018,
-      "vote_average": 7.373,
-      "vote_count": 271,
-      "director": "Lars Kraume",
-      "actors": "Leonard Scheicher, Tom Gramenz, Lena Klenke",
-      "genres": "Drama, History",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 453278,
-      "title": "The Rider",
-      "overview": "Once a rising star of the rodeo circuit, and a gifted horse trainer, young cowboy Brady is warned that his riding days are over after a horse crushed his skull at a rodeo. In an attempt to regain control of his own fate, Brady undertakes a search for a new identity and what it means to be a man in the heartland of the United States.",
-      "poster_path": "/cFsrA0Is5xode2INrPj1VJcQ18n.jpg",
-      "release_date": "2018-03-28",
-      "year": 2018,
-      "vote_average": 7.255,
-      "vote_count": 591,
-      "director": "Chloé Zhao",
-      "actors": "Brady Jandreau, Tim Jandreau, Lilly Jandreau",
-      "genres": "Drama, Western",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 538362,
-      "title": "On My Skin",
-      "overview": "The incredible true story behind the most controversial Italian court cases in recent years. Stefano Cucchi was arrested for a minor crime and mysteriously found dead during his detention. In one week's time, a family is changed forever.",
-      "poster_path": "/rwPgE6fLxuJmPWi8fFjgENJMAjr.jpg",
-      "release_date": "2018-09-12",
-      "year": 2018,
-      "vote_average": 8.004,
-      "vote_count": 1912,
-      "director": "Alessio Cremonini",
-      "actors": "Alessandro Borghi, Max Tortora, Jasmine Trinca",
-      "genres": "Drama",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "name": "Netflix Standard with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 517331,
-      "title": "The Realm",
-      "overview": "Manuel, a Spanish politician whose high-class lifestyle is based on nefarious and illegal business threatens to break his entire party after a newspaper exposes him to the public eye. Rather than admit to any wrongdoing, he decides to sell out his whole party in an effort to avoid jail time. It's a decision that will put many lives at risk.",
-      "poster_path": "/8C4rnA6r7myYdJBgeZLgCvy5RPS.jpg",
-      "release_date": "2018-09-28",
-      "year": 2018,
-      "vote_average": 7.1,
-      "vote_count": 501,
-      "director": "Rodrigo Sorogoyen",
-      "actors": "Antonio de la Torre, Josep Maria Pou, Mónica López",
-      "genres": "Thriller, Mystery, Drama",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 515916,
-      "title": "Girl",
-      "overview": "A promising teenage dancer enrolls at a prestigious ballet school while grappling with her gender dysphoria.",
-      "poster_path": "/a6WKjZ1eHrKV8u1DYqjW4yUPuC.jpg",
-      "release_date": "2018-09-18",
-      "year": 2018,
-      "vote_average": 7.137,
-      "vote_count": 793,
-      "director": "Lukas Dhont",
-      "actors": "Victor Polster, Arieh Worthalter, Oliver Bodart",
+      "vote_average": 6.715,
+      "vote_count": 246,
+      "director": "Orson Welles",
+      "actors": "John Huston, Oja Kodar, Peter Bogdanovich",
       "genres": "Drama",
       "providers": {
         "streaming": [
@@ -44371,6 +44595,117 @@
       "genres": "Drama, Crime, History",
       "providers": {
         "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 454693,
+      "title": "The Silent Revolution",
+      "overview": "In 1956 Stalinstadt, East Germany, during the Hungarian uprising against Soviets is taking place, local teenagers perform a seemingly harmless act that causes unexpected consequences.",
+      "poster_path": "/yiir3WyRQaGY8HULN5lQlSf8qSI.jpg",
+      "release_date": "2018-03-01",
+      "year": 2018,
+      "vote_average": 7.373,
+      "vote_count": 271,
+      "director": "Lars Kraume",
+      "actors": "Leonard Scheicher, Tom Gramenz, Lena Klenke",
+      "genres": "Drama, History",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 504603,
+      "title": "The World Is Yours",
+      "overview": "To escape his life of crime, a Paris drug dealer takes on one last job involving Spain, unhinged gangsters, his longtime crush and his scheming mother.",
+      "poster_path": "/b8l0pdMuVgqIYXBvNUr4TXdpmFj.jpg",
+      "release_date": "2018-08-15",
+      "year": 2018,
+      "vote_average": 6.689,
+      "vote_count": 455,
+      "director": "Romain Gavras",
+      "actors": "Karim Leklou, Isabelle Adjani, Vincent Cassel",
+      "genres": "Comedy, Crime",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "MUBI",
+            "logo": "https://image.tmdb.org/t/p/original/k7iSlvgWzZuO4zU5PcBjhABMuia.png"
+          },
+          {
+            "name": "MUBI Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/w1hl8HszsPf5aAGT0mVY0O6LYP4.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 466532,
+      "title": "Clara",
+      "overview": "An astronomer becomes obsessed with searching the cosmos for signs of life beyond Earth which leads to a shocking discovery.",
+      "poster_path": "/uaWAjD4y64qkvGzgNNj9vDrjX2l.jpg",
+      "release_date": "2018-11-30",
+      "year": 2018,
+      "vote_average": 7.373,
+      "vote_count": 245,
+      "director": "Akash Sherman",
+      "actors": "Patrick J. Adams, Troian Bellisario, Kristen Hager",
+      "genres": "Science Fiction, Drama, Romance",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 517331,
+      "title": "The Realm",
+      "overview": "Manuel, a Spanish politician whose high-class lifestyle is based on nefarious and illegal business threatens to break his entire party after a newspaper exposes him to the public eye. Rather than admit to any wrongdoing, he decides to sell out his whole party in an effort to avoid jail time. It's a decision that will put many lives at risk.",
+      "poster_path": "/8C4rnA6r7myYdJBgeZLgCvy5RPS.jpg",
+      "release_date": "2018-09-28",
+      "year": 2018,
+      "vote_average": 7.1,
+      "vote_count": 501,
+      "director": "Rodrigo Sorogoyen",
+      "actors": "Antonio de la Torre, Josep Maria Pou, Mónica López",
+      "genres": "Thriller, Mystery, Drama",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 538362,
+      "title": "On My Skin",
+      "overview": "The incredible true story behind the most controversial Italian court cases in recent years. Stefano Cucchi was arrested for a minor crime and mysteriously found dead during his detention. In one week's time, a family is changed forever.",
+      "poster_path": "/rwPgE6fLxuJmPWi8fFjgENJMAjr.jpg",
+      "release_date": "2018-09-12",
+      "year": 2018,
+      "vote_average": 8.004,
+      "vote_count": 1912,
+      "director": "Alessio Cremonini",
+      "actors": "Alessandro Borghi, Max Tortora, Jasmine Trinca",
+      "genres": "Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
       },
       "type": "movie"
     },
@@ -45638,7 +45973,7 @@
       "year": 2019,
       "vote_average": 7.092,
       "vote_count": 6141,
-      "director": "Tyler Gillett",
+      "director": "Matt Bettinelli-Olpin",
       "actors": "Samara Weaving, Adam Brody, Mark O'Brien",
       "genres": "Horror, Comedy",
       "providers": {
@@ -45826,7 +46161,7 @@
       "year": 2019,
       "vote_average": 7.17,
       "vote_count": 5818,
-      "director": "Josh Safdie",
+      "director": "Benny Safdie",
       "actors": "Adam Sandler, LaKeith Stanfield, Julia Fox",
       "genres": "Drama, Thriller, Crime",
       "providers": {
@@ -47937,7 +48272,7 @@
       "year": 2019,
       "vote_average": 6.655,
       "vote_count": 1473,
-      "director": "Scott Beck",
+      "director": "Bryan Woods",
       "actors": "Katie Stevens, Will Brittain, Lauryn McClain",
       "genres": "Horror, Thriller",
       "providers": {
@@ -48989,7 +49324,7 @@
       "year": 2019,
       "vote_average": 7.614,
       "vote_count": 1214,
-      "director": "Kleber Mendonça Filho",
+      "director": "Juliano Dornelles",
       "actors": "Bárbara Colen, Thomás Aquino, Silvero Pereira",
       "genres": "Mystery, Western, Thriller",
       "providers": {
@@ -49571,7 +49906,7 @@
       "year": 2019,
       "vote_average": 6.921,
       "vote_count": 381,
-      "director": "Leïla Sy",
+      "director": "Alix Mathurin",
       "actors": "Bakary Diombera, Jammeh Diangana, Chloé Jouannet",
       "genres": "Drama, Crime",
       "providers": {
@@ -50021,7 +50356,7 @@
       "year": 2019,
       "vote_average": 6.815,
       "vote_count": 445,
-      "director": "Andrew Rhymer",
+      "director": "Jeff Chan",
       "actors": "Jack Quaid, Maya Erskine, Beck Bennett",
       "genres": "Comedy, Romance",
       "providers": {
@@ -50216,36 +50551,110 @@
       "type": "movie"
     },
     {
-      "id": 579245,
-      "title": "The Specials",
-      "overview": "For twenty years, Bruno and Malik have lived in a different world—the world of autistic children and teens. In charge of two separate nonprofit organizations (The Hatch & The Shelter), they train young people from underprivileged areas to be caregivers for extreme cases that have been refused by all other institutions. It’s an exceptional partnership, outside of traditional settings, for some quite extraordinary characters.",
-      "poster_path": "/zJziqrnSOzKiV0TrNVZ3AS0NMKI.jpg",
-      "release_date": "2019-10-23",
+      "id": 535356,
+      "title": "Elisa & Marcela",
+      "overview": "The film tells the true story of Elisa Sánchez Loriga and Marcela Gracia Ibeas, two women in 1901 Spain who fell deeply in love. To overcome societal and legal barriers to their relationship, Elisa assumes a male identity, enabling the pair to marry in secret. Their daring act makes them the first recorded same-sex couple to marry in Spain, but their love is tested as they face relentless persecution and sacrifice.",
+      "poster_path": "/zOd1CB3TgV1RLtnCHtDSPeC9tId.jpg",
+      "release_date": "2019-05-24",
       "year": 2019,
-      "vote_average": 7.762,
-      "vote_count": 1023,
-      "director": "Olivier Nakache",
-      "actors": "Vincent Cassel, Reda Kateb, Hélène Vincent",
-      "genres": "Comedy, Drama",
+      "vote_average": 7.305,
+      "vote_count": 412,
+      "director": "Isabel Coixet",
+      "actors": "Natalia de Molina, Greta Fernández, Sara Casasnovas",
+      "genres": "Drama, Romance",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 596054,
+      "title": "Heroic Losers",
+      "overview": "In a town in the Northwest of the province of Buenos Aires, a group of neighbors is organized to recover the economy of the area, but when the corralito is implemented in the country and they suffer a fraud, their hopes disappear. Now, they will unite to recover the lost money and give the blow of their lives to their greatest enemy.",
+      "poster_path": "/9MaAzW8sERDcIEYORE7jzeCew3P.jpg",
+      "release_date": "2019-08-15",
+      "year": 2019,
+      "vote_average": 7.536,
+      "vote_count": 643,
+      "director": "Sebastián Borensztein",
+      "actors": "Ricardo Darín, Luis Brandoni, Chino Darín",
+      "genres": "Comedy, Thriller",
       "providers": {
         "streaming": []
       },
       "type": "movie"
     },
     {
-      "id": 621191,
-      "title": "Blue Story",
-      "overview": "Blue Story is a tragic tale of a friendship between Timmy and Marco, two young boys from opposing postcodes. Timmy, a shy, smart, naive and timid young boy from Deptford, goes to school in Peckham where he strikes up a friendship with Marco, a charismatic, streetwise kid from the local area. Although from warring postcodes, the two quickly form a firm friendship until it is tested and they wind up on rival sides of a street war. Blue Story depicts elements of Rapman's own personal experiences and aspects of his childhood.",
-      "poster_path": "/qI4Rw83LxKq07xIjM3RcbKcWpAM.jpg",
-      "release_date": "2019-11-22",
+      "id": 570503,
+      "title": "Tune in for Love",
+      "overview": "During the 1990s, hardworking Mi-soo and optimistic Hyun-woo meet at a bakery and fall in love while exchanging stories on a radio station, but while their paths keep crossing, the timing never seems to work out.",
+      "poster_path": "/7yaF5BOtPjQH8JDSSiVbzdrsWM4.jpg",
+      "release_date": "2019-08-28",
       "year": 2019,
-      "vote_average": 7.247,
-      "vote_count": 257,
-      "director": "Rapman",
-      "actors": "Stephen Odubola, Micheal Ward, Khali Best",
-      "genres": "Crime, Drama, Romance",
+      "vote_average": 7.706,
+      "vote_count": 337,
+      "director": "Jung Ji-woo",
+      "actors": "Kim Go-eun, Jung Hae-in, Park Hae-joon",
+      "genres": "Romance, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 536176,
+      "title": "Brexit: The Uncivil War",
+      "overview": "As he steers the campaign for the United Kingdom to leave the European Union, a strategist uncovers data and voter sentiment to design a subversive plan.",
+      "poster_path": "/AcEPeTBU6UoCi8PgSjRxAi8pEy1.jpg",
+      "release_date": "2019-01-19",
+      "year": 2019,
+      "vote_average": 6.608,
+      "vote_count": 380,
+      "director": "Toby Haynes",
+      "actors": "Benedict Cumberbatch, Rory Kinnear, John Heffernan",
+      "genres": "History, TV Movie, Drama",
       "providers": {
         "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 565179,
+      "title": "The First King",
+      "overview": "Romulus and Remus, two shepherds and loyal brothers, end up taking part to a journey that will lead one of them to be the founder of the greatest nation ever seen. However, the fate of the chosen one will pass from killing his own brother.",
+      "poster_path": "/dqBU63M3cKy7pfVsmhrbgY5X8iv.jpg",
+      "release_date": "2019-01-31",
+      "year": 2019,
+      "vote_average": 7.1,
+      "vote_count": 1142,
+      "director": "Matteo Rovere",
+      "actors": "Alessandro Borghi, Alessio Lapice, Fabrizio Rongione",
+      "genres": "History, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          }
+        ]
       },
       "type": "movie"
     },
@@ -50270,6 +50679,199 @@
           {
             "name": "Netflix Standard with Ads",
             "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 417466,
+      "title": "Monos",
+      "overview": "On a faraway mountaintop, eight kids with guns watch over a hostage and a conscripted milk cow.",
+      "poster_path": "/sMcvyEqzwWyaUhuUaJtiZuc7Ku5.jpg",
+      "release_date": "2019-08-15",
+      "year": 2019,
+      "vote_average": 6.629,
+      "vote_count": 473,
+      "director": "Alejandro Landes Echavarría",
+      "actors": "Moisés Arias, Julianne Nicholson, Sofia Buenaventura",
+      "genres": "Drama, Thriller, Crime, War",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 617708,
+      "title": "La llorona",
+      "overview": "Accused of the genocide of Mayan people, retired general Enrique is trapped in his mansion by massive protests. Abandoned by his staff, the indignant old man and his family must face the devastating truth of his actions and the growing sense that a wrathful supernatural force is targeting them for his crimes.",
+      "poster_path": "/n2O3cSuxSKlnCiEXI2CB5auXA2G.jpg",
+      "release_date": "2019-07-25",
+      "year": 2019,
+      "vote_average": 6.395,
+      "vote_count": 395,
+      "director": "Jayro Bustamante",
+      "actors": "María Mercedes Coroy, Sabrina De La Hoz, Margarita Kénefic",
+      "genres": "Thriller, Horror, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          },
+          {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+          },
+          {
+            "name": "AMC Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
+          },
+          {
+            "name": "AMC+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+          },
+          {
+            "name": "AMC+",
+            "logo": "https://image.tmdb.org/t/p/original/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
+          },
+          {
+            "name": "Sundance Now",
+            "logo": "https://image.tmdb.org/t/p/original/uSoP5JLrUjHWDFikg9EJKcm7IvQ.png"
+          },
+          {
+            "name": "Shudder Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/yb4PbHPVpvJ2JizOuZoJSLXsjcG.png"
+          },
+          {
+            "name": "Shudder Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/56UClPygDruoT7kvuPeIMJC59Zx.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 619441,
+      "title": "Goodbye",
+      "overview": "Seville, Spain. Juan Santos, a convicted petty criminal, gets out of jail for a day to celebrate with Triana, his wife, the first communion of their daughter Estrella.",
+      "poster_path": "/tzr7XZNEq6zwgBVQzrrEHieOUI2.jpg",
+      "release_date": "2019-11-22",
+      "year": 2019,
+      "vote_average": 7.01,
+      "vote_count": 243,
+      "director": "Paco Cabezas",
+      "actors": "Mario Casas, Natalia de Molina, Ruth Díaz",
+      "genres": "Drama, Thriller",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 519473,
+      "title": "Nancy Drew and the Hidden Staircase",
+      "overview": "Nancy Drew, a smart high schooler with a penchant for keen observation and deduction, stumbles upon the haunting of a local home. A bit of an outsider struggling to fit into her new surroundings, Nancy and her pals set out to solve the mystery, make new friends, and establish their place in the community",
+      "poster_path": "/g805FevFI8BkmvorvyITZ1kGJcr.jpg",
+      "release_date": "2019-03-15",
+      "year": 2019,
+      "vote_average": 6.351,
+      "vote_count": 270,
+      "director": "Katt Shea",
+      "actors": "Sophia Lillis, Sam Trammell, Andrew Matthew Welch",
+      "genres": "Crime, Family, Mystery",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 523172,
+      "title": "Late Night",
+      "overview": "A legendary late-night talk show host's world is turned upside down when she hires her only female staff writer. Originally intended to smooth over diversity concerns, her decision has unexpectedly hilarious consequences as the two women separated by culture and generation are united by their love of a biting punchline.",
+      "poster_path": "/xxwb5KBqS0SHsUcyLgWMk3vuVxY.jpg",
+      "release_date": "2019-01-25",
+      "year": 2019,
+      "vote_average": 6.392,
+      "vote_count": 922,
+      "director": "Nisha Ganatra",
+      "actors": "Emma Thompson, Mindy Kaling, Max Casella",
+      "genres": "Comedy, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 574321,
+      "title": "Only the Animals",
+      "overview": "Following the disappearance of the glamorous and secretive Evelyne Ducat during a blizzard in the highlands of southern France, the lives of five people inextricably linked to Evelyne are brought together to devastating effect as the local police investigate the case.",
+      "poster_path": "/zdAS6PT1AZIL7s1q9xTkOMDjU5z.jpg",
+      "release_date": "2019-12-04",
+      "year": 2019,
+      "vote_average": 6.706,
+      "vote_count": 350,
+      "director": "Dominik Moll",
+      "actors": "Denis Ménochet, Laure Calamy, Damien Bonnard",
+      "genres": "Drama, Crime",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Cohen Media Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/89EaG6G6QpQnxfquTLSPNlpRhF8.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 583268,
+      "title": "Someone, Somewhere",
+      "overview": "Rémy and Mélanie live next door to each other in Paris but have never met. The two thirty-year-old Parisians search for connections online, but never have much success. Falling deeper into loneliness and depression, both decide to start attending regular therapy. With the help of their therapists, they uncover the real roots of their issues, and find that the connection they were both searching for is much closer than they thought.",
+      "poster_path": "/fvLIx12fkIbroJ6mPIFdOryfFzG.jpg",
+      "release_date": "2019-09-11",
+      "year": 2019,
+      "vote_average": 6.393,
+      "vote_count": 737,
+      "director": "Cédric Klapisch",
+      "actors": "François Civil, Ana Girardot, Camille Cottin",
+      "genres": "Drama, Romance, Comedy",
+      "providers": {
+        "streaming": [
+          {
+            "name": "France Channel Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/gLOsC3f7mrM7tc7VFxrlxXOk3oq.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 613868,
+      "title": "Cousins",
+      "overview": "Lucas is a young man who lives with his religious aunt Lourdes in a quiet country town. He helps his aunt by holding religious meetings with the ladies of the area, in the living room, playing biblical songs on the keyboard. This quiet life will end as soon as the charitable aunt communicates the arrival of another nephew, Mario, just out of jail. The clash of reality between the cousins ends up causing unusual situations, and an unexpected attraction among the boys.",
+      "poster_path": "/2o0pzmuQKFhuPnz4hvpfjd3BlNR.jpg",
+      "release_date": "2019-12-10",
+      "year": 2019,
+      "vote_average": 7.741,
+      "vote_count": 372,
+      "director": "Mauro Carvalho",
+      "actors": "Thiago Cazado, Paulo Sousa, Juliana Zancanaro",
+      "genres": "Comedy, Romance, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Dekkoo",
+            "logo": "https://image.tmdb.org/t/p/original/pqiY6w53xNELS5Y16pYQYvCxgE.png"
           }
         ]
       },
@@ -50310,6 +50912,66 @@
       "type": "movie"
     },
     {
+      "id": 525946,
+      "title": "Troop Zero",
+      "overview": "In rural 1977 Georgia, a misfit girl dreams of life in outer space. When a national competition offers her a chance at her dream, to be recorded on NASA’s Golden Record, she recruits a makeshift troupe of Birdie Scouts, forging friendships that last a lifetime and beyond.",
+      "poster_path": "/yr1RzTrVIfS5n9zvClUfAtZDyUn.jpg",
+      "release_date": "2019-02-01",
+      "year": 2019,
+      "vote_average": 6.951,
+      "vote_count": 318,
+      "director": "Bertie",
+      "actors": "Mckenna Grace, Viola Davis, Jim Gaffigan",
+      "genres": "Comedy, Drama, Family",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 574241,
+      "title": "Poms",
+      "overview": "After moving to a retirement community, loner Martha eventually befriends her fun-loving neighbor, Sheryl, and forms a cheerleading club for young-at-heart seniors, though they face roadblocks along the way.",
+      "poster_path": "/m2ksKdmWIoUh3GJfu9oEBLorjAJ.jpg",
+      "release_date": "2019-05-09",
+      "year": 2019,
+      "vote_average": 6.572,
+      "vote_count": 230,
+      "director": "Zara Hayes",
+      "actors": "Diane Keaton, Jacki Weaver, Celia Weston",
+      "genres": "Comedy, Drama",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 621191,
+      "title": "Blue Story",
+      "overview": "Blue Story is a tragic tale of a friendship between Timmy and Marco, two young boys from opposing postcodes. Timmy, a shy, smart, naive and timid young boy from Deptford, goes to school in Peckham where he strikes up a friendship with Marco, a charismatic, streetwise kid from the local area. Although from warring postcodes, the two quickly form a firm friendship until it is tested and they wind up on rival sides of a street war. Blue Story depicts elements of Rapman's own personal experiences and aspects of his childhood.",
+      "poster_path": "/qI4Rw83LxKq07xIjM3RcbKcWpAM.jpg",
+      "release_date": "2019-11-22",
+      "year": 2019,
+      "vote_average": 7.247,
+      "vote_count": 257,
+      "director": "Rapman",
+      "actors": "Stephen Odubola, Micheal Ward, Khali Best",
+      "genres": "Crime, Drama, Romance",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
       "id": 471707,
       "title": "Corpus Christi",
       "overview": "A pious 20-year-old juvenile delinquent is sent to work at a sawmill in a small town; on arrival, he dresses up as a priest and accidentally takes over the local parish. The arrival of this young, charismatic preacher is an opportunity for the local community to begin the healing process after a tragedy that happened a year prior.",
@@ -50330,158 +50992,6 @@
           {
             "name": "Film Movement Plus Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/zy8e5KYnkpB8qbLJUvzMnaynBSZ.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 567566,
-      "title": "The Rifleman",
-      "overview": "The love story of sixteen-year-old Arturs is interrupted by the First World War. After losing his mother and his home, he finds some consolation in joining the army, because this is the first time national battalions are allowed in the Russian Empire. But war is nothing like Arturs imagined – no glory, no fairness. It is brutal and painful. Arturs is now completely alone as war takes the lives of his father and brother. Also, no progress is made in the promised quick resolution of the war and timely return home. Within the notion that only he alone cares about returning home and that his homeland is just a playground for other nations, Arturs finds strength for the final battle and eventually returns home to start everything from scratch, just like his newly born country.",
-      "poster_path": "/cYMVgoTsFbn0HbDwUSxhWCD63mp.jpg",
-      "release_date": "2019-11-11",
-      "year": 2019,
-      "vote_average": 7.3,
-      "vote_count": 209,
-      "director": "Dzintars Dreibergs",
-      "actors": "Oto Brantevics, Vilis Daudziņš, Ivars Krasts",
-      "genres": "War, Drama, History",
-      "providers": {
-        "streaming": [
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 652722,
-      "title": "In the Arms of an Assassin",
-      "overview": "Victor (William Levy) is one of the world’s most handsome  men, but he has a deep secret – he is a cold blooded assassin. Smooth talking and seductive, Victor was raised to do one thing only, which is to kill for money. When he is sent to the home of a brutal drug lord to collect payment for his most recent hit, he encounters the beautiful Sarai (Alicia Sanz), who has been forced to spend the last 9 years of her life with the drug lord.",
-      "poster_path": "/vOF2dVniPoc2Y5yVG1F3GvbP4Y9.jpg",
-      "release_date": "2019-12-06",
-      "year": 2019,
-      "vote_average": 7.743,
-      "vote_count": 438,
-      "director": "Matías Moltrasio",
-      "actors": "William Levy, Alicia Sanz, Roberto Sosa",
-      "genres": "Romance, Thriller",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 500860,
-      "title": "The Mustang",
-      "overview": "While participating in a rehabilitation program training wild mustangs, a convict at first struggles to connect with the horses and his fellow inmates, but he learns to confront his violent past as he soothes an especially feisty horse.",
-      "poster_path": "/sXQzQcjNAYYosymYPVaXh1nYKaJ.jpg",
-      "release_date": "2019-03-15",
-      "year": 2019,
-      "vote_average": 6.927,
-      "vote_count": 453,
-      "director": "Laure de Clermont-Tonnerre",
-      "actors": "Matthias Schoenaerts, Jason Mitchell, Gideon Adlon",
-      "genres": "Drama",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 291984,
-      "title": "The Death & Life of John F. Donovan",
-      "overview": "A decade after the death of an American TV star, a young actor reminisces about the written correspondence he once shared with him, as well as the impact those letters had on both their lives.",
-      "poster_path": "/2bhI7Ivk7VmvUaJaDTxJUgOXp1E.jpg",
-      "release_date": "2019-03-13",
-      "year": 2019,
-      "vote_average": 6.85,
-      "vote_count": 738,
-      "director": "Xavier Dolan",
-      "actors": "Kit Harington, Natalie Portman, Jacob Tremblay",
-      "genres": "Drama",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          },
-          {
-            "name": "Lionsgate+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
-          },
-          {
-            "name": "Amazon Prime Video with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 613868,
-      "title": "Cousins",
-      "overview": "Lucas is a young man who lives with his religious aunt Lourdes in a quiet country town. He helps his aunt by holding religious meetings with the ladies of the area, in the living room, playing biblical songs on the keyboard. This quiet life will end as soon as the charitable aunt communicates the arrival of another nephew, Mario, just out of jail. The clash of reality between the cousins ends up causing unusual situations, and an unexpected attraction among the boys.",
-      "poster_path": "/2o0pzmuQKFhuPnz4hvpfjd3BlNR.jpg",
-      "release_date": "2019-12-10",
-      "year": 2019,
-      "vote_average": 7.741,
-      "vote_count": 372,
-      "director": "Mauro Carvalho",
-      "actors": "Thiago Cazado, Paulo Sousa, Juliana Zancanaro",
-      "genres": "Comedy, Romance, Drama",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Dekkoo",
-            "logo": "https://image.tmdb.org/t/p/original/pqiY6w53xNELS5Y16pYQYvCxgE.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 583268,
-      "title": "Someone, Somewhere",
-      "overview": "Rémy and Mélanie live next door to each other in Paris but have never met. The two thirty-year-old Parisians search for connections online, but never have much success. Falling deeper into loneliness and depression, both decide to start attending regular therapy. With the help of their therapists, they uncover the real roots of their issues, and find that the connection they were both searching for is much closer than they thought.",
-      "poster_path": "/fvLIx12fkIbroJ6mPIFdOryfFzG.jpg",
-      "release_date": "2019-09-11",
-      "year": 2019,
-      "vote_average": 6.393,
-      "vote_count": 737,
-      "director": "Cédric Klapisch",
-      "actors": "François Civil, Ana Girardot, Camille Cottin",
-      "genres": "Drama, Romance, Comedy",
-      "providers": {
-        "streaming": [
-          {
-            "name": "France Channel Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/gLOsC3f7mrM7tc7VFxrlxXOk3oq.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 574321,
-      "title": "Only the Animals",
-      "overview": "Following the disappearance of the glamorous and secretive Evelyne Ducat during a blizzard in the highlands of southern France, the lives of five people inextricably linked to Evelyne are brought together to devastating effect as the local police investigate the case.",
-      "poster_path": "/zdAS6PT1AZIL7s1q9xTkOMDjU5z.jpg",
-      "release_date": "2019-12-04",
-      "year": 2019,
-      "vote_average": 6.706,
-      "vote_count": 350,
-      "director": "Dominik Moll",
-      "actors": "Denis Ménochet, Laure Calamy, Damien Bonnard",
-      "genres": "Drama, Crime",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Cohen Media Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/89EaG6G6QpQnxfquTLSPNlpRhF8.png"
           }
         ]
       },
@@ -50522,6 +51032,36 @@
       "type": "movie"
     },
     {
+      "id": 291984,
+      "title": "The Death & Life of John F. Donovan",
+      "overview": "A decade after the death of an American TV star, a young actor reminisces about the written correspondence he once shared with him, as well as the impact those letters had on both their lives.",
+      "poster_path": "/2bhI7Ivk7VmvUaJaDTxJUgOXp1E.jpg",
+      "release_date": "2019-03-13",
+      "year": 2019,
+      "vote_average": 6.85,
+      "vote_count": 738,
+      "director": "Xavier Dolan",
+      "actors": "Kit Harington, Natalie Portman, Jacob Tremblay",
+      "genres": "Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Lionsgate+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
       "id": 567973,
       "title": "Furie",
       "overview": "When a little girl is kidnapped by a trafficking ring, they soon find they messed with the wrong child. Her mother, a notorious former gang leader, is close on their trail and will go to any lengths to bring her child home.",
@@ -50556,6 +51096,45 @@
       "type": "movie"
     },
     {
+      "id": 579245,
+      "title": "The Specials",
+      "overview": "For twenty years, Bruno and Malik have lived in a different world—the world of autistic children and teens. In charge of two separate nonprofit organizations (The Hatch & The Shelter), they train young people from underprivileged areas to be caregivers for extreme cases that have been refused by all other institutions. It’s an exceptional partnership, outside of traditional settings, for some quite extraordinary characters.",
+      "poster_path": "/zJziqrnSOzKiV0TrNVZ3AS0NMKI.jpg",
+      "release_date": "2019-10-23",
+      "year": 2019,
+      "vote_average": 7.762,
+      "vote_count": 1023,
+      "director": "Éric Toledano",
+      "actors": "Vincent Cassel, Reda Kateb, Hélène Vincent",
+      "genres": "Comedy, Drama",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 567566,
+      "title": "The Rifleman",
+      "overview": "The love story of sixteen-year-old Arturs is interrupted by the First World War. After losing his mother and his home, he finds some consolation in joining the army, because this is the first time national battalions are allowed in the Russian Empire. But war is nothing like Arturs imagined – no glory, no fairness. It is brutal and painful. Arturs is now completely alone as war takes the lives of his father and brother. Also, no progress is made in the promised quick resolution of the war and timely return home. Within the notion that only he alone cares about returning home and that his homeland is just a playground for other nations, Arturs finds strength for the final battle and eventually returns home to start everything from scratch, just like his newly born country.",
+      "poster_path": "/cYMVgoTsFbn0HbDwUSxhWCD63mp.jpg",
+      "release_date": "2019-11-11",
+      "year": 2019,
+      "vote_average": 7.3,
+      "vote_count": 209,
+      "director": "Dzintars Dreibergs",
+      "actors": "Oto Brantevics, Vilis Daudziņš, Ivars Krasts",
+      "genres": "War, Drama, History",
+      "providers": {
+        "streaming": [
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
       "id": 514684,
       "title": "Why Don't You Just Die!",
       "overview": "Andrey, a detective and the world's most horrible father, brings together a terrible group of people in his apartment: his resentful actress daughter, an angry thug, and a cheated cop. Each one of them has a reason to want revenge..",
@@ -50574,6 +51153,40 @@
             "logo": "https://image.tmdb.org/t/p/original/uVhUzKH7taAxHZGrRMZ4IqIbQxe.png"
           }
         ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 652722,
+      "title": "In the Arms of an Assassin",
+      "overview": "Victor (William Levy) is one of the world’s most handsome  men, but he has a deep secret – he is a cold blooded assassin. Smooth talking and seductive, Victor was raised to do one thing only, which is to kill for money. When he is sent to the home of a brutal drug lord to collect payment for his most recent hit, he encounters the beautiful Sarai (Alicia Sanz), who has been forced to spend the last 9 years of her life with the drug lord.",
+      "poster_path": "/vOF2dVniPoc2Y5yVG1F3GvbP4Y9.jpg",
+      "release_date": "2019-12-06",
+      "year": 2019,
+      "vote_average": 7.743,
+      "vote_count": 438,
+      "director": "Matías Moltrasio",
+      "actors": "William Levy, Alicia Sanz, Roberto Sosa",
+      "genres": "Romance, Thriller",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 500860,
+      "title": "The Mustang",
+      "overview": "While participating in a rehabilitation program training wild mustangs, a convict at first struggles to connect with the horses and his fellow inmates, but he learns to confront his violent past as he soothes an especially feisty horse.",
+      "poster_path": "/sXQzQcjNAYYosymYPVaXh1nYKaJ.jpg",
+      "release_date": "2019-03-15",
+      "year": 2019,
+      "vote_average": 6.927,
+      "vote_count": 453,
+      "director": "Laure de Clermont-Tonnerre",
+      "actors": "Matthias Schoenaerts, Jason Mitchell, Gideon Adlon",
+      "genres": "Drama",
+      "providers": {
+        "streaming": []
       },
       "type": "movie"
     },
@@ -51026,7 +51639,7 @@
       "year": 2019,
       "vote_average": 6.868,
       "vote_count": 826,
-      "director": "Grand Corps Malade",
+      "director": "Mehdi Idir",
       "actors": "Zita Hanrot, Liam Pierron, Soufiane Guerrab",
       "genres": "Drama, Comedy, Family",
       "providers": {
@@ -51729,7 +52342,7 @@
       "year": 2019,
       "vote_average": 6.553,
       "vote_count": 491,
-      "director": "Maxime Govare",
+      "director": "Cédric Le Gallo",
       "actors": "Nicolas Gob, Alban Lenoir, Geoffrey Couët",
       "genres": "Comedy",
       "providers": {
@@ -52152,7 +52765,7 @@
       "year": 2020,
       "vote_average": 7.097,
       "vote_count": 9039,
-      "director": "Adil El Arbi",
+      "director": "Bilall Fallah",
       "actors": "Will Smith, Martin Lawrence, Vanessa Hudgens",
       "genres": "Thriller, Action, Crime",
       "providers": {
@@ -52269,6 +52882,62 @@
       "type": "movie"
     },
     {
+      "id": 337401,
+      "title": "Mulan",
+      "overview": "When the Emperor of China issues a decree that one man per family must serve in the Imperial Chinese Army to defend the country from Huns, Hua Mulan, the eldest daughter of an honored warrior, steps in to take the place of her ailing father. She is spirited, determined and quick on her feet. Disguised as a man by the name of Hua Jun, she is tested every step of the way and must harness her innermost strength and embrace her true potential.",
+      "poster_path": "/aKx1ARwG55zZ0GpRvU2WrGrCG9o.jpg",
+      "release_date": "2020-09-04",
+      "year": 2020,
+      "vote_average": 6.803,
+      "vote_count": 7268,
+      "director": "Niki Caro",
+      "actors": "Liu Yifei, Donnie Yen, Gong Li",
+      "genres": "Adventure, Fantasy, Action",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 570670,
+      "title": "The Invisible Man",
+      "overview": "When Cecilia's abusive ex takes his own life and leaves her his fortune, she suspects his death was a hoax. As a series of coincidences turn lethal, Cecilia works to prove that she is being hunted by someone nobody can see.",
+      "poster_path": "/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
+      "release_date": "2020-02-26",
+      "year": 2020,
+      "vote_average": 7.078,
+      "vote_count": 6639,
+      "director": "Leigh Whannell",
+      "actors": "Elisabeth Moss, Aldis Hodge, Storm Reid",
+      "genres": "Thriller, Science Fiction, Horror",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
+      "id": 448119,
+      "title": "Dolittle",
+      "overview": "After losing his wife seven years earlier, the eccentric Dr. John Dolittle, famed doctor and veterinarian of Queen Victoria’s England, hermits himself away behind the high walls of Dolittle Manor with only his menagerie of exotic animals for company. But when the young queen falls gravely ill, a reluctant Dolittle is forced to set sail on an epic adventure to a mythical island in search of a cure, regaining his wit and courage as he crosses old adversaries and discovers wondrous creatures.",
+      "poster_path": "/3Nt3v1uzUgfSuVARD1AnI9g9Zl9.jpg",
+      "release_date": "2020-01-02",
+      "year": 2020,
+      "vote_average": 6.559,
+      "vote_count": 4018,
+      "director": "Stephen Gaghan",
+      "actors": "Robert Downey Jr., Harry Collett, Michael Sheen",
+      "genres": "Family, Comedy, Fantasy, Adventure",
+      "providers": {
+        "streaming": []
+      },
+      "type": "movie"
+    },
+    {
       "id": 516486,
       "title": "Greyhound",
       "overview": "A first-time captain leads a convoy of allied ships carrying thousands of soldiers across the treacherous waters of the \"Black Pit\" to the front lines of WWII. With no air cover protection for 5 days, the captain and his convoy must battle the surrounding enemy Nazi U-boats in order to give the allies a chance to win the war.",
@@ -52295,56 +52964,17 @@
       "type": "movie"
     },
     {
-      "id": 337401,
-      "title": "Mulan",
-      "overview": "When the Emperor of China issues a decree that one man per family must serve in the Imperial Chinese Army to defend the country from Huns, Hua Mulan, the eldest daughter of an honored warrior, steps in to take the place of her ailing father. She is spirited, determined and quick on her feet. Disguised as a man by the name of Hua Jun, she is tested every step of the way and must harness her innermost strength and embrace her true potential.",
-      "poster_path": "/aKx1ARwG55zZ0GpRvU2WrGrCG9o.jpg",
-      "release_date": "2020-09-04",
+      "id": 556678,
+      "title": "Emma.",
+      "overview": "In 1800s England, a well-meaning but selfish young woman meddles in the love lives of her friends.",
+      "poster_path": "/uHpHzbHLSsVmAuuGuQSpyVDZmDc.jpg",
+      "release_date": "2020-02-13",
       "year": 2020,
-      "vote_average": 6.803,
-      "vote_count": 7266,
-      "director": "Niki Caro",
-      "actors": "Liu Yifei, Donnie Yen, Gong Li",
-      "genres": "Adventure, Fantasy, Action",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 448119,
-      "title": "Dolittle",
-      "overview": "After losing his wife seven years earlier, the eccentric Dr. John Dolittle, famed doctor and veterinarian of Queen Victoria’s England, hermits himself away behind the high walls of Dolittle Manor with only his menagerie of exotic animals for company. But when the young queen falls gravely ill, a reluctant Dolittle is forced to set sail on an epic adventure to a mythical island in search of a cure, regaining his wit and courage as he crosses old adversaries and discovers wondrous creatures.",
-      "poster_path": "/3Nt3v1uzUgfSuVARD1AnI9g9Zl9.jpg",
-      "release_date": "2020-01-02",
-      "year": 2020,
-      "vote_average": 6.56,
-      "vote_count": 4017,
-      "director": "Stephen Gaghan",
-      "actors": "Robert Downey Jr., Harry Collett, Michael Sheen",
-      "genres": "Family, Comedy, Fantasy, Adventure",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 570670,
-      "title": "The Invisible Man",
-      "overview": "When Cecilia's abusive ex takes his own life and leaves her his fortune, she suspects his death was a hoax. As a series of coincidences turn lethal, Cecilia works to prove that she is being hunted by someone nobody can see.",
-      "poster_path": "/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
-      "release_date": "2020-02-26",
-      "year": 2020,
-      "vote_average": 7.078,
-      "vote_count": 6639,
-      "director": "Leigh Whannell",
-      "actors": "Elisabeth Moss, Aldis Hodge, Storm Reid",
-      "genres": "Thriller, Science Fiction, Horror",
+      "vote_average": 6.994,
+      "vote_count": 2069,
+      "director": "Autumn de Wilde",
+      "actors": "Anya Taylor-Joy, Johnny Flynn, Josh O'Connor",
+      "genres": "Comedy, Romance, Drama",
       "providers": {
         "streaming": []
       },
@@ -52357,8 +52987,8 @@
       "poster_path": "/eeqvAzCccAZOhU3RfbvHB3s44S6.jpg",
       "release_date": "2020-07-15",
       "year": 2020,
-      "vote_average": 6.659,
-      "vote_count": 2749,
+      "vote_average": 6.658,
+      "vote_count": 2750,
       "director": "Yeon Sang-ho",
       "actors": "Gang Dong-won, Lee Jung-hyun, Lee Re",
       "genres": "Horror, Action, Thriller, Adventure",
@@ -52389,111 +53019,26 @@
       "type": "movie"
     },
     {
-      "id": 556678,
-      "title": "Emma.",
-      "overview": "In 1800s England, a well-meaning but selfish young woman meddles in the love lives of her friends.",
-      "poster_path": "/uHpHzbHLSsVmAuuGuQSpyVDZmDc.jpg",
-      "release_date": "2020-02-13",
+      "id": 547016,
+      "title": "The Old Guard",
+      "overview": "Four undying warriors who've secretly protected humanity for centuries become targeted for their mysterious powers just as they discover a new immortal.",
+      "poster_path": "/cjr4NWURcVN3gW5FlHeabgBHLrY.jpg",
+      "release_date": "2020-07-09",
       "year": 2020,
-      "vote_average": 6.994,
-      "vote_count": 2068,
-      "director": "Autumn de Wilde",
-      "actors": "Anya Taylor-Joy, Johnny Flynn, Josh O'Connor",
-      "genres": "Comedy, Romance, Drama",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
-      "id": 582014,
-      "title": "Promising Young Woman",
-      "overview": "A young woman, traumatized by a tragic event in her past, seeks out vengeance against those who crossed her path.",
-      "poster_path": "/73QoFJFmUrJfDG2EynFjNc5gJxk.jpg",
-      "release_date": "2020-12-13",
-      "year": 2020,
-      "vote_average": 7.4,
-      "vote_count": 4001,
-      "director": "Emerald Fennell",
-      "actors": "Carey Mulligan, Bo Burnham, Alison Brie",
-      "genres": "Thriller, Crime, Drama",
+      "vote_average": 7.07,
+      "vote_count": 5105,
+      "director": "Gina Prince-Bythewood",
+      "actors": "Charlize Theron, KiKi Layne, Veronica Ngô",
+      "genres": "Action, Fantasy",
       "providers": {
         "streaming": [
           {
-            "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
           },
           {
-            "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-          },
-          {
-            "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 443791,
-      "title": "Underwater",
-      "overview": "After an earthquake destroys their underwater station, six researchers must navigate two miles along the dangerous, unknown depths of the ocean floor to make it to safety in a race against time.",
-      "poster_path": "/gzlbb3yeVISpQ3REd3Ga1scWGTU.jpg",
-      "release_date": "2020-01-08",
-      "year": 2020,
-      "vote_average": 6.3,
-      "vote_count": 3761,
-      "director": "William Eubank",
-      "actors": "Kristen Stewart, Vincent Cassel, Mamoudou Athie",
-      "genres": "Horror, Science Fiction",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-          },
-          {
-            "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-          },
-          {
-            "name": "FXNow",
-            "logo": "https://image.tmdb.org/t/p/original/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png"
-          },
-          {
-            "name": "Amazon Prime Video with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 481848,
-      "title": "The Call of the Wild",
-      "overview": "Buck is a big-hearted dog whose blissful domestic life is turned upside down when he is suddenly uprooted from his California home and transplanted to the exotic wilds of the Yukon during the Gold Rush of the 1890s. As the newest rookie on a mail delivery dog sled team—and later its leader—Buck experiences the adventure of a lifetime, ultimately finding his true place in the world and becoming his own master.",
-      "poster_path": "/33VdppGbeNxICrFUtW2WpGHvfYc.jpg",
-      "release_date": "2020-02-19",
-      "year": 2020,
-      "vote_average": 7.499,
-      "vote_count": 4076,
-      "director": "Chris Sanders",
-      "actors": "Harrison Ford, Dan Stevens, Colin Woodell",
-      "genres": "Adventure, Family, Drama",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
           }
         ]
       },
@@ -52507,7 +53052,7 @@
       "release_date": "2020-09-24",
       "year": 2020,
       "vote_average": 7.627,
-      "vote_count": 4094,
+      "vote_count": 4095,
       "director": "Thomas Vinterberg",
       "actors": "Mads Mikkelsen, Thomas Bo Larsen, Magnus Millang",
       "genres": "Drama",
@@ -52532,6 +53077,32 @@
           {
             "name": "Amazon Prime Video with Ads",
             "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 615665,
+      "title": "Holidate",
+      "overview": "Fed up with being single on holidays, two strangers agree to be each other's platonic plus-ones all year long, only to catch real feelings along the way.",
+      "poster_path": "/oXCLSlCRWWHsSSwLJSVIC0DDWsE.jpg",
+      "release_date": "2020-10-27",
+      "year": 2020,
+      "vote_average": 6.949,
+      "vote_count": 2452,
+      "director": "John Whitesell",
+      "actors": "Emma Roberts, Luke Bracey, Kristin Chenoweth",
+      "genres": "Comedy, Romance",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
           }
         ]
       },
@@ -52568,49 +53139,6 @@
       "type": "movie"
     },
     {
-      "id": 547016,
-      "title": "The Old Guard",
-      "overview": "Four undying warriors who've secretly protected humanity for centuries become targeted for their mysterious powers just as they discover a new immortal.",
-      "poster_path": "/cjr4NWURcVN3gW5FlHeabgBHLrY.jpg",
-      "release_date": "2020-07-09",
-      "year": 2020,
-      "vote_average": 7.071,
-      "vote_count": 5104,
-      "director": "Gina Prince-Bythewood",
-      "actors": "Charlize Theron, KiKi Layne, Veronica Ngô",
-      "genres": "Action, Fantasy",
-      "providers": {
-        "streaming": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "name": "Netflix Standard with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 531219,
-      "title": "Roald Dahl's The Witches",
-      "overview": "In late 1967, a young orphaned boy goes to live with his loving grandma in the rural Alabama town of Demopolis. As the boy and his grandmother encounter some deceptively glamorous but thoroughly diabolical witches, she wisely whisks him away to a seaside resort. Regrettably, they arrive at precisely the same time that the world's Grand High Witch has gathered.",
-      "poster_path": "/betExZlgK0l7CZ9CsCBVcwO1OjL.jpg",
-      "release_date": "2020-10-26",
-      "year": 2020,
-      "vote_average": 6.33,
-      "vote_count": 3112,
-      "director": "Robert Zemeckis",
-      "actors": "Anne Hathaway, Octavia Spencer, Stanley Tucci",
-      "genres": "Comedy, Fantasy, Family",
-      "providers": {
-        "streaming": []
-      },
-      "type": "movie"
-    },
-    {
       "id": 627725,
       "title": "The Banker",
       "overview": "In the 1960s, two entrepreneurs hatch an ingenious business plan to fight for housing integration—and equal access to the American Dream.",
@@ -52637,17 +53165,85 @@
       "type": "movie"
     },
     {
-      "id": 615665,
-      "title": "Holidate",
-      "overview": "Fed up with being single on holidays, two strangers agree to be each other's platonic plus-ones all year long, only to catch real feelings along the way.",
-      "poster_path": "/oXCLSlCRWWHsSSwLJSVIC0DDWsE.jpg",
-      "release_date": "2020-10-27",
+      "id": 443791,
+      "title": "Underwater",
+      "overview": "After an earthquake destroys their underwater station, six researchers must navigate two miles along the dangerous, unknown depths of the ocean floor to make it to safety in a race against time.",
+      "poster_path": "/gzlbb3yeVISpQ3REd3Ga1scWGTU.jpg",
+      "release_date": "2020-01-08",
       "year": 2020,
-      "vote_average": 6.9,
-      "vote_count": 2451,
-      "director": "John Whitesell",
-      "actors": "Emma Roberts, Luke Bracey, Kristin Chenoweth",
-      "genres": "Comedy, Romance",
+      "vote_average": 6.322,
+      "vote_count": 3762,
+      "director": "William Eubank",
+      "actors": "Kristen Stewart, Vincent Cassel, Mamoudou Athie",
+      "genres": "Horror, Science Fiction",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          },
+          {
+            "name": "YouTube TV",
+            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+          },
+          {
+            "name": "FXNow",
+            "logo": "https://image.tmdb.org/t/p/original/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 582014,
+      "title": "Promising Young Woman",
+      "overview": "A young woman, traumatized by a tragic event in her past, seeks out vengeance against those who crossed her path.",
+      "poster_path": "/73QoFJFmUrJfDG2EynFjNc5gJxk.jpg",
+      "release_date": "2020-12-13",
+      "year": 2020,
+      "vote_average": 7.363,
+      "vote_count": 4002,
+      "director": "Emerald Fennell",
+      "actors": "Carey Mulligan, Bo Burnham, Alison Brie",
+      "genres": "Thriller, Crime, Drama",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Peacock Premium",
+            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+          },
+          {
+            "name": "YouTube TV",
+            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+          },
+          {
+            "name": "Peacock Premium Plus",
+            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 499932,
+      "title": "The Devil All the Time",
+      "overview": "In Knockemstiff, Ohio and its neighboring backwoods, sinister characters converge around young Arvin Russell as he fights the evil forces that threaten him and his family.",
+      "poster_path": "/bVL7LGq528h3KzeNI90HOVbV5uW.jpg",
+      "release_date": "2020-09-11",
+      "year": 2020,
+      "vote_average": 7.166,
+      "vote_count": 3899,
+      "director": "Antonio Campos",
+      "actors": "Tom Holland, Robert Pattinson, Bill Skarsgård",
+      "genres": "Crime, Drama, Thriller",
       "providers": {
         "streaming": [
           {
@@ -52663,40 +53259,45 @@
       "type": "movie"
     },
     {
-      "id": 723072,
-      "title": "Host",
-      "overview": "Six friends hire a medium to hold a séance via Zoom during lockdown — but they get far more than they bargained for as things quickly go wrong. When an evil spirit starts invading their homes, they begin to realise they might not survive the night.",
-      "poster_path": "/h7dZpJDORYs5c56dydbrLFkEXpE.jpg",
-      "release_date": "2020-09-10",
+      "id": 481848,
+      "title": "The Call of the Wild",
+      "overview": "Buck is a big-hearted dog whose blissful domestic life is turned upside down when he is suddenly uprooted from his California home and transplanted to the exotic wilds of the Yukon during the Gold Rush of the 1890s. As the newest rookie on a mail delivery dog sled team—and later its leader—Buck experiences the adventure of a lifetime, ultimately finding his true place in the world and becoming his own master.",
+      "poster_path": "/33VdppGbeNxICrFUtW2WpGHvfYc.jpg",
+      "release_date": "2020-02-19",
       "year": 2020,
-      "vote_average": 6.57,
-      "vote_count": 1405,
-      "director": "Rob Savage",
-      "actors": "Haley Bishop, Jemma Moore, Emma Louise Webb",
-      "genres": "Horror",
+      "vote_average": 7.499,
+      "vote_count": 4076,
+      "director": "Chris Sanders",
+      "actors": "Harrison Ford, Dan Stevens, Colin Woodell",
+      "genres": "Adventure, Family, Drama",
       "providers": {
         "streaming": [
           {
-            "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
           },
           {
-            "name": "AMC+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
-          },
-          {
-            "name": "Shudder",
-            "logo": "https://image.tmdb.org/t/p/original/58O6yqUFM6qoOiBNAddJs7xNKc.png"
-          },
-          {
-            "name": "Shudder Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/yb4PbHPVpvJ2JizOuZoJSLXsjcG.png"
-          },
-          {
-            "name": "Shudder Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/56UClPygDruoT7kvuPeIMJC59Zx.png"
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 531219,
+      "title": "Roald Dahl's The Witches",
+      "overview": "In late 1967, a young orphaned boy goes to live with his loving grandma in the rural Alabama town of Demopolis. As the boy and his grandmother encounter some deceptively glamorous but thoroughly diabolical witches, she wisely whisks him away to a seaside resort. Regrettably, they arrive at precisely the same time that the world's Grand High Witch has gathered.",
+      "poster_path": "/betExZlgK0l7CZ9CsCBVcwO1OjL.jpg",
+      "release_date": "2020-10-26",
+      "year": 2020,
+      "vote_average": 6.33,
+      "vote_count": 3112,
+      "director": "Robert Zemeckis",
+      "actors": "Anne Hathaway, Octavia Spencer, Stanley Tucci",
+      "genres": "Comedy, Fantasy, Family",
+      "providers": {
+        "streaming": []
       },
       "type": "movie"
     },
@@ -52707,8 +53308,8 @@
       "poster_path": "/xfIcONZO4AiWpzm3jEpbR4llzVX.jpg",
       "release_date": "2020-07-16",
       "year": 2020,
-      "vote_average": 6.421,
-      "vote_count": 2649,
+      "vote_average": 6.42,
+      "vote_count": 2650,
       "director": "Derrick Borte",
       "actors": "Russell Crowe, Caren Pistorius, Gabriel Bateman",
       "genres": "Action, Thriller, Horror",
@@ -52831,6 +53432,44 @@
           {
             "name": "UP Faith & Family Amazon Channel ",
             "logo": "https://image.tmdb.org/t/p/original/okzVQmpdFwtSRTvkIUr8vSSWNCj.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 723072,
+      "title": "Host",
+      "overview": "Six friends hire a medium to hold a séance via Zoom during lockdown — but they get far more than they bargained for as things quickly go wrong. When an evil spirit starts invading their homes, they begin to realise they might not survive the night.",
+      "poster_path": "/h7dZpJDORYs5c56dydbrLFkEXpE.jpg",
+      "release_date": "2020-09-10",
+      "year": 2020,
+      "vote_average": 6.568,
+      "vote_count": 1406,
+      "director": "Rob Savage",
+      "actors": "Haley Bishop, Jemma Moore, Emma Louise Webb",
+      "genres": "Horror",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+          },
+          {
+            "name": "AMC+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+          },
+          {
+            "name": "Shudder",
+            "logo": "https://image.tmdb.org/t/p/original/58O6yqUFM6qoOiBNAddJs7xNKc.png"
+          },
+          {
+            "name": "Shudder Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/yb4PbHPVpvJ2JizOuZoJSLXsjcG.png"
+          },
+          {
+            "name": "Shudder Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/56UClPygDruoT7kvuPeIMJC59Zx.png"
           }
         ]
       },
@@ -53414,7 +54053,7 @@
       "year": 2020,
       "vote_average": 6.407,
       "vote_count": 3222,
-      "director": "Ariel Schulman",
+      "director": "Henry Joost",
       "actors": "Jamie Foxx, Joseph Gordon-Levitt, Dominique Fishback",
       "genres": "Action, Crime, Science Fiction, Thriller",
       "providers": {
@@ -54842,7 +55481,7 @@
       "year": 2020,
       "vote_average": 6.349,
       "vote_count": 1205,
-      "director": "Justin Benson",
+      "director": "Aaron Moorhead",
       "actors": "Anthony Mackie, Jamie Dornan, Katie Aselton",
       "genres": "Horror, Science Fiction, Thriller",
       "providers": {
@@ -57883,7 +58522,7 @@
       "year": 2020,
       "vote_average": 6.697,
       "vote_count": 625,
-      "director": "Damiano D'Innocenzo",
+      "director": "Fabio D'Innocenzo",
       "actors": "Elio Germano, Tommaso Di Cola, Giulietta Rebeggiani",
       "genres": "Drama",
       "providers": {
@@ -61076,7 +61715,7 @@
       "year": 2021,
       "vote_average": 6.6,
       "vote_count": 489,
-      "director": "Gastón Duprat",
+      "director": "Mariano Cohn",
       "actors": "Penélope Cruz, Antonio Banderas, Oscar Martínez",
       "genres": "Comedy, Drama",
       "providers": {
@@ -62347,7 +62986,7 @@
       "year": 2021,
       "vote_average": 6.4,
       "vote_count": 166,
-      "director": "Tsui Hark",
+      "director": "Chen Kaige",
       "actors": "Wu Jing, Jackson Yee, Duan Yihong",
       "genres": "Drama, War",
       "providers": {
@@ -63865,7 +64504,7 @@
       "year": 2021,
       "vote_average": 6.75,
       "vote_count": 186,
-      "director": "Li Xijie",
+      "director": "Zhang Zhulin",
       "actors": "Xie Miao, Chen Guanying, Sergio De Ieso",
       "genres": "Action, Adventure, History, Drama",
       "providers": {
@@ -71982,7 +72621,7 @@
       "year": 2022,
       "vote_average": 6.266,
       "vote_count": 295,
-      "director": "Adam Patterson",
+      "director": "Declan Lawn",
       "actors": "Gemma Arterton, James Norton, Marisa Abela",
       "genres": "Thriller, Drama",
       "providers": {
@@ -72604,7 +73243,7 @@
       "year": 2022,
       "vote_average": 6.296,
       "vote_count": 449,
-      "director": "Vanessa Winter",
+      "director": "Joseph Winter",
       "actors": "Joseph Winter, Melanie Stone, Jason K. Wixom",
       "genres": "Horror, Comedy, Fantasy",
       "providers": {
@@ -75014,7 +75653,7 @@
       "year": 2022,
       "vote_average": 7.2,
       "vote_count": 177,
-      "director": "Alexandre Jollien",
+      "director": "Bernard Campan",
       "actors": "Bernard Campan, Alexandre Jollien, Tiphaine Daviot",
       "genres": "Comedy, Drama",
       "providers": {
@@ -76080,7 +76719,7 @@
       "year": 2023,
       "vote_average": 6.9,
       "vote_count": 3477,
-      "director": "Matt Bettinelli-Olpin",
+      "director": "Tyler Gillett",
       "actors": "Melissa Barrera, Jenna Ortega, Jasmin Savoy Brown",
       "genres": "Horror, Thriller, Crime",
       "providers": {
@@ -80562,7 +81201,7 @@
       "year": 2023,
       "vote_average": 6.488,
       "vote_count": 123,
-      "director": "Cui Rui",
+      "director": "Liu Xiang",
       "actors": "Zhu Yilong, Ni Ni, Janice Man Wing-San",
       "genres": "Mystery, Crime, Thriller",
       "providers": {
@@ -81122,7 +81761,7 @@
       "year": 2023,
       "vote_average": 7.0,
       "vote_count": 374,
-      "director": "Nicholas Fabiano",
+      "director": "Richard Alan Reid",
       "actors": "Lucy Hale, Grant Gustin, Jane Seymour",
       "genres": "Comedy, Romance",
       "providers": {
@@ -81382,7 +82021,7 @@
       "year": 2023,
       "vote_average": 7.2,
       "vote_count": 358,
-      "director": "William Kaufman",
+      "director": "Johnny Strong",
       "actors": "Johnny Strong, Athena Durner, Raj Kala",
       "genres": "Action, War, Drama",
       "providers": {
@@ -84873,7 +85512,7 @@
       "year": 2023,
       "vote_average": 6.223,
       "vote_count": 141,
-      "director": "Paul China",
+      "director": "Benjamin China",
       "actors": "Phoebe Tonkin, Lamorne Morris, Madison Hu",
       "genres": "Horror, Thriller",
       "providers": {
@@ -89371,7 +90010,7 @@
       "year": 2024,
       "vote_average": 7.215,
       "vote_count": 654,
-      "director": "Logan George",
+      "director": "Celine Held",
       "actors": "Dylan O'Brien, Eliza Scanlen, Caroline Falk",
       "genres": "Mystery, Science Fiction, Thriller",
       "providers": {
@@ -91051,7 +91690,7 @@
       "year": 2024,
       "vote_average": 6.6,
       "vote_count": 204,
-      "director": "Veronika Franz",
+      "director": "Severin Fiala",
       "actors": "Anja Plaschg, Maria Hofstätter, David Scheid",
       "genres": "Drama, Mystery, History, Horror",
       "providers": {
@@ -91309,7 +91948,7 @@
       "year": 2024,
       "vote_average": 6.309,
       "vote_count": 1112,
-      "director": "Brian Netto",
+      "director": "Adam Schindler",
       "actors": "Kelsey Asbille, Finn Wittrock, Moray Treadwell",
       "genres": "Horror, Thriller",
       "providers": {
@@ -95414,7 +96053,7 @@
       "vote_average": 7.667,
       "vote_count": 105,
       "director": "Rahul Sadasivan",
-      "actors": "Arjun Ashokan, Mammootty, Sidharth Bharathan",
+      "actors": "Mammootty, Arjun Ashokan, Sidharth Bharathan",
       "genres": "Drama, Horror, Thriller",
       "providers": {
         "streaming": []
@@ -96579,7 +97218,7 @@
       "year": 2024,
       "vote_average": 6.102,
       "vote_count": 137,
-      "director": "Fabio Grassadonia",
+      "director": "Antonio Piazza",
       "actors": "Toni Servillo, Elio Germano, Daniela Marra",
       "genres": "Crime, Drama, History",
       "providers": {
@@ -97489,8 +98128,8 @@
       "poster_path": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
       "release_date": "2025-07-23",
       "year": 2025,
-      "vote_average": 6.915,
-      "vote_count": 4396,
+      "vote_average": 6.917,
+      "vote_count": 4400,
       "director": "Matt Shakman",
       "actors": "Pedro Pascal, Vanessa Kirby, Ebon Moss-Bachrach",
       "genres": "Science Fiction, Adventure, Action",
@@ -97511,8 +98150,8 @@
       "poster_path": "/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
       "release_date": "2025-04-30",
       "year": 2025,
-      "vote_average": 7.278,
-      "vote_count": 4551,
+      "vote_average": 7.3,
+      "vote_count": 4559,
       "director": "Jake Schreier",
       "actors": "Florence Pugh, Sebastian Stan, Julia Louis-Dreyfus",
       "genres": "Action, Science Fiction, Adventure",
@@ -97533,8 +98172,8 @@
       "poster_path": "/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
       "release_date": "2025-12-17",
       "year": 2025,
-      "vote_average": 7.625,
-      "vote_count": 4866,
+      "vote_average": 7.624,
+      "vote_count": 4873,
       "director": "James Cameron",
       "actors": "Sam Worthington, Zoe Saldaña, Sigourney Weaver",
       "genres": "Science Fiction, Adventure, Fantasy",
@@ -97549,14 +98188,40 @@
       "type": "movie"
     },
     {
+      "id": 1233413,
+      "title": "Sinners",
+      "overview": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "poster_path": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+      "release_date": "2025-04-16",
+      "year": 2025,
+      "vote_average": 7.5,
+      "vote_count": 5805,
+      "director": "Ryan Coogler",
+      "actors": "Michael B. Jordan, Hailee Steinfeld, Miles Caton",
+      "genres": "Horror, Action, Thriller",
+      "providers": {
+        "streaming": [
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
       "id": 911430,
       "title": "F1",
       "overview": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory.",
       "poster_path": "/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
       "release_date": "2025-06-25",
       "year": 2025,
-      "vote_average": 7.829,
-      "vote_count": 5209,
+      "vote_average": 7.828,
+      "vote_count": 5214,
       "director": "Joseph Kosinski",
       "actors": "Brad Pitt, Damson Idris, Javier Bardem",
       "genres": "Action, Drama",
@@ -97581,8 +98246,8 @@
       "poster_path": "/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
       "release_date": "2025-07-09",
       "year": 2025,
-      "vote_average": 7.304,
-      "vote_count": 5941,
+      "vote_average": 7.305,
+      "vote_count": 5943,
       "director": "James Gunn",
       "actors": "David Corenswet, Rachel Brosnahan, Nicholas Hoult",
       "genres": "Science Fiction, Adventure, Action",
@@ -97609,40 +98274,14 @@
       "type": "movie"
     },
     {
-      "id": 1233413,
-      "title": "Sinners",
-      "overview": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
-      "poster_path": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
-      "release_date": "2025-04-16",
-      "year": 2025,
-      "vote_average": 7.524,
-      "vote_count": 5796,
-      "director": "Ryan Coogler",
-      "actors": "Michael B. Jordan, Hailee Steinfeld, Miles Caton",
-      "genres": "Horror, Action, Thriller",
-      "providers": {
-        "streaming": [
-          {
-            "name": "HBO Max Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-          },
-          {
-            "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
       "id": 575265,
       "title": "Mission: Impossible - The Final Reckoning",
       "overview": "Ethan Hunt and team continue their search for the terrifying AI known as the Entity — which has infiltrated intelligence networks all over the globe — with the world's governments and a mysterious ghost from Hunt's past on their trail. Joined by new allies and armed with the means to shut the Entity down for good, Hunt is in a race against time to prevent the world as we know it from changing forever.",
       "poster_path": "/iKPsC9EFUafRP9SrUznI61getVP.jpg",
       "release_date": "2025-05-17",
       "year": 2025,
-      "vote_average": 7.2,
-      "vote_count": 3458,
+      "vote_average": 7.167,
+      "vote_count": 3463,
       "director": "Christopher McQuarrie",
       "actors": "Tom Cruise, Hayley Atwell, Ving Rhames",
       "genres": "Action, Thriller, Adventure",
@@ -97700,7 +98339,7 @@
       "release_date": "2025-12-18",
       "year": 2025,
       "vote_average": 7.22,
-      "vote_count": 3498,
+      "vote_count": 3500,
       "director": "Paul Feig",
       "actors": "Sydney Sweeney, Amanda Seyfried, Brandon Sklenar",
       "genres": "Mystery, Thriller",
@@ -97733,8 +98372,8 @@
       "poster_path": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
       "release_date": "2025-09-23",
       "year": 2025,
-      "vote_average": 7.342,
-      "vote_count": 4735,
+      "vote_average": 7.341,
+      "vote_count": 4742,
       "director": "Paul Thomas Anderson",
       "actors": "Leonardo DiCaprio, Sean Penn, Chase Infiniti",
       "genres": "Thriller, Crime, Comedy",
@@ -97789,7 +98428,7 @@
       "release_date": "2025-06-06",
       "year": 2025,
       "vote_average": 7.91,
-      "vote_count": 3328,
+      "vote_count": 3333,
       "director": "Dean DeBlois",
       "actors": "Mason Thames, Nico Parker, Gerard Butler",
       "genres": "Fantasy, Family, Action, Adventure",
@@ -97808,14 +98447,40 @@
       "type": "movie"
     },
     {
+      "id": 1234821,
+      "title": "Jurassic World Rebirth",
+      "overview": "Five years after the events of Jurassic World Dominion, covert operations expert Zora Bennett is contracted to lead a skilled team on a top-secret mission to secure genetic material from the world's three most massive dinosaurs. When Zora's operation intersects with a civilian family whose boating expedition was capsized, they all find themselves stranded on an island where they come face-to-face with a sinister, shocking discovery that's been hidden from the world for decades.",
+      "poster_path": "/1RICxzeoNCAO5NpcRMIgg1XT6fm.jpg",
+      "release_date": "2025-06-23",
+      "year": 2025,
+      "vote_average": 6.232,
+      "vote_count": 4046,
+      "director": "Gareth Edwards",
+      "actors": "Scarlett Johansson, Mahershala Ali, Jonathan Bailey",
+      "genres": "Science Fiction, Adventure, Action",
+      "providers": {
+        "streaming": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Netflix Standard with Ads",
+            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
       "id": 950387,
       "title": "A Minecraft Movie",
       "overview": "Four misfits find themselves struggling with ordinary problems when they are suddenly pulled through a mysterious portal into the Overworld: a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected, expert crafter, Steve.",
       "poster_path": "/yFHHfHcUgGAxziP1C3lLt0q2T4s.jpg",
       "release_date": "2025-03-31",
       "year": 2025,
-      "vote_average": 6.168,
-      "vote_count": 3534,
+      "vote_average": 6.166,
+      "vote_count": 3539,
       "director": "Jared Hess",
       "actors": "Jason Momoa, Jack Black, Sebastian Eugene Hansen",
       "genres": "Family, Fantasy, Comedy, Adventure",
@@ -97838,17 +98503,17 @@
       "type": "movie"
     },
     {
-      "id": 1234821,
-      "title": "Jurassic World Rebirth",
-      "overview": "Five years after the events of Jurassic World Dominion, covert operations expert Zora Bennett is contracted to lead a skilled team on a top-secret mission to secure genetic material from the world's three most massive dinosaurs. When Zora's operation intersects with a civilian family whose boating expedition was capsized, they all find themselves stranded on an island where they come face-to-face with a sinister, shocking discovery that's been hidden from the world for decades.",
-      "poster_path": "/1RICxzeoNCAO5NpcRMIgg1XT6fm.jpg",
-      "release_date": "2025-06-23",
+      "id": 1062722,
+      "title": "Frankenstein",
+      "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+      "poster_path": "/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+      "release_date": "2025-10-17",
       "year": 2025,
-      "vote_average": 6.231,
-      "vote_count": 4044,
-      "director": "Gareth Edwards",
-      "actors": "Scarlett Johansson, Mahershala Ali, Jonathan Bailey",
-      "genres": "Science Fiction, Adventure, Action",
+      "vote_average": 7.583,
+      "vote_count": 4225,
+      "director": "Guillermo del Toro",
+      "actors": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
+      "genres": "Drama, Fantasy, Horror",
       "providers": {
         "streaming": [
           {
@@ -97870,8 +98535,8 @@
       "poster_path": "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
       "release_date": "2025-08-04",
       "year": 2025,
-      "vote_average": 7.244,
-      "vote_count": 4509,
+      "vote_average": 7.245,
+      "vote_count": 4512,
       "director": "Zach Cregger",
       "actors": "Julia Garner, Josh Brolin, Alden Ehrenreich",
       "genres": "Horror, Mystery",
@@ -97894,56 +98559,38 @@
       "type": "movie"
     },
     {
-      "id": 1062722,
-      "title": "Frankenstein",
-      "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
-      "poster_path": "/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
-      "release_date": "2025-10-17",
+      "id": 696506,
+      "title": "Mickey 17",
+      "overview": "Unlikely hero Mickey Barnes finds himself in the extraordinary circumstance of working for an employer who demands the ultimate commitment to the job… to die, for a living.",
+      "poster_path": "/edKpE9B5qN3e559OuMCLZdW1iBZ.jpg",
+      "release_date": "2025-02-28",
       "year": 2025,
-      "vote_average": 7.583,
-      "vote_count": 4224,
-      "director": "Guillermo del Toro",
-      "actors": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
-      "genres": "Drama, Fantasy, Horror",
+      "vote_average": 6.819,
+      "vote_count": 4380,
+      "director": "Bong Joon Ho",
+      "actors": "Robert Pattinson, Naomi Ackie, Steven Yeun",
+      "genres": "Science Fiction, Comedy, Adventure",
       "providers": {
         "streaming": [
           {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "name": "Hulu",
+            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
           },
-          {
-            "name": "Netflix Standard with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ]
-      },
-      "type": "movie"
-    },
-    {
-      "id": 541671,
-      "title": "Ballerina",
-      "overview": "Taking place during the events of John Wick: Chapter 3 – Parabellum, Eve Macarro begins her training in the assassin traditions of the Ruska Roma.",
-      "poster_path": "/2VUmvqsHb6cEtdfscEA6fqqVzLg.jpg",
-      "release_date": "2025-06-04",
-      "year": 2025,
-      "vote_average": 7.245,
-      "vote_count": 3225,
-      "director": "Len Wiseman",
-      "actors": "Ana de Armas, Keanu Reeves, Ian McShane",
-      "genres": "Action, Thriller, Crime",
-      "providers": {
-        "streaming": [
           {
             "name": "HBO Max Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          },
+          {
+            "name": "Cinemax Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
           },
           {
             "name": "HBO Max",
             "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
           },
           {
-            "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+            "name": "Cinemax Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/eArBCdklkA9DKiESboGkyv3rVQ7.png"
           }
         ]
       },
@@ -98016,6 +98663,36 @@
           {
             "name": "Apple TV Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/giKLP7saeUA0WykEPRyZUcOVv92.png"
+          }
+        ]
+      },
+      "type": "movie"
+    },
+    {
+      "id": 541671,
+      "title": "Ballerina",
+      "overview": "Taking place during the events of John Wick: Chapter 3 – Parabellum, Eve Macarro begins her training in the assassin traditions of the Ruska Roma.",
+      "poster_path": "/2VUmvqsHb6cEtdfscEA6fqqVzLg.jpg",
+      "release_date": "2025-06-04",
+      "year": 2025,
+      "vote_average": 7.245,
+      "vote_count": 3226,
+      "director": "Len Wiseman",
+      "actors": "Ana de Armas, Keanu Reeves, Ian McShane",
+      "genres": "Action, Thriller, Crime",
+      "providers": {
+        "streaming": [
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          },
+          {
+            "name": "Starz Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
           }
         ]
       },
@@ -102123,7 +102800,7 @@
       "year": 2025,
       "vote_average": 6.359,
       "vote_count": 295,
-      "director": "Anna Boden",
+      "director": "Ryan Fleck",
       "actors": "Jay Ellis, Pedro Pascal, Ben Mendelsohn",
       "genres": "Action, Crime, Comedy",
       "providers": {
@@ -102961,7 +103638,7 @@
       "year": 2025,
       "vote_average": 6.588,
       "vote_count": 147,
-      "director": "Scott McGehee",
+      "director": "David Siegel",
       "actors": "Naomi Watts, Bill Murray, Ann Dowd",
       "genres": "Comedy, Drama",
       "providers": {
@@ -110630,7 +111307,7 @@
       "vote_count": 546,
       "director": "Brian Duffield",
       "actors": "Austin Abrams, Josh Brolin, Elisabeth Shue",
-      "genres": "Thriller",
+      "genres": "Thriller, Drama, Horror",
       "providers": {
         "streaming": []
       },
@@ -116442,7 +117119,7 @@
       "year": 2026,
       "vote_average": 7.429,
       "vote_count": 325,
-      "director": "Charles Kinnane",
+      "director": "Daniel Kinnane",
       "actors": "Kevin James, Nicole Grimaudo, Kim Coates",
       "genres": "Romance, Comedy",
       "providers": {
@@ -118437,7 +119114,7 @@
       "year": 2026,
       "vote_average": 7.282,
       "vote_count": 94,
-      "director": "Marcus Olsson",
+      "director": "Thérèse Ahlbeck",
       "actors": "Henrik Dorsin, Sissela Benn, Jonas Karlsson",
       "genres": "Drama, History, War",
       "providers": {
@@ -134388,15 +135065,15 @@
         "in_production": true,
         "last_episode": {
           "season": 4,
-          "episode": 26,
-          "air_date": "2026-12-21",
-          "name": "Episode 26"
-        },
-        "next_episode": {
-          "season": 4,
           "episode": 27,
           "air_date": "2026-12-22",
           "name": "Episode 27"
+        },
+        "next_episode": {
+          "season": 4,
+          "episode": 28,
+          "air_date": "2026-12-23",
+          "name": "Episode 28"
         }
       },
       "providers": {
@@ -164070,15 +164747,15 @@
         "in_production": true,
         "last_episode": {
           "season": 5,
-          "episode": 233,
-          "air_date": "2026-12-21",
-          "name": "Episode 233"
-        },
-        "next_episode": {
-          "season": 5,
           "episode": 234,
           "air_date": "2026-12-22",
           "name": "Episode 234"
+        },
+        "next_episode": {
+          "season": 5,
+          "episode": 235,
+          "air_date": "2026-12-23",
+          "name": "Episode 235"
         }
       },
       "providers": {
@@ -164728,7 +165405,7 @@
       "year": 2023,
       "vote_average": 7.992,
       "vote_count": 958,
-      "actors": "Norman Reedus, Melissa McBride, Eduardo Noriega",
+      "actors": "Norman Reedus, Melissa McBride, Jimmy Smits",
       "genres": "Sci-Fi & Fantasy, Action & Adventure, Drama",
       "tv_status": {
         "status": "Returning Series",
@@ -169481,15 +170158,15 @@
         "in_production": true,
         "last_episode": {
           "season": 2,
-          "episode": 3,
-          "air_date": "2026-12-15",
-          "name": "Like a Surgeon, but Better"
-        },
-        "next_episode": {
-          "season": 2,
           "episode": 4,
           "air_date": "2026-12-22",
           "name": "Wolves Are Pack Animals"
+        },
+        "next_episode": {
+          "season": 2,
+          "episode": 5,
+          "air_date": "2026-12-29",
+          "name": "Get Yancy"
         }
       },
       "providers": {
@@ -170110,15 +170787,15 @@
         "in_production": true,
         "last_episode": {
           "season": 4,
-          "episode": 129,
-          "air_date": "2026-12-21",
-          "name": "Episode 129"
-        },
-        "next_episode": {
-          "season": 4,
           "episode": 130,
           "air_date": "2026-12-22",
           "name": "Episode 130"
+        },
+        "next_episode": {
+          "season": 4,
+          "episode": 131,
+          "air_date": "2026-12-23",
+          "name": "Episode 131"
         }
       },
       "providers": {
@@ -175573,15 +176250,15 @@
         "in_production": true,
         "last_episode": {
           "season": 2,
-          "episode": 8,
-          "air_date": "2026-12-15",
-          "name": "Fast Greens Do Not Hold"
-        },
-        "next_episode": {
-          "season": 2,
           "episode": 9,
           "air_date": "2026-12-22",
           "name": "Let 'er Rip"
+        },
+        "next_episode": {
+          "season": 2,
+          "episode": 10,
+          "air_date": "2026-12-29",
+          "name": "Like Nobody’s Watching"
         }
       },
       "providers": {
@@ -182503,15 +183180,15 @@
         "in_production": true,
         "last_episode": {
           "season": 1,
-          "episode": 1,
-          "air_date": "2026-12-15",
-          "name": "Episode 1"
-        },
-        "next_episode": {
-          "season": 1,
           "episode": 2,
           "air_date": "2026-12-22",
           "name": "Episode 2"
+        },
+        "next_episode": {
+          "season": 1,
+          "episode": 3,
+          "air_date": "2026-12-29",
+          "name": "Episode 3"
         }
       },
       "providers": {
@@ -183160,7 +183837,7 @@
       "year": 2026,
       "vote_average": 8.4,
       "vote_count": 1350,
-      "actors": "Peter Claffey, Dexter Sol Ansell",
+      "actors": "Peter Claffey, Dexter Sol Ansell, Lucy Boynton",
       "genres": "Drama, Sci-Fi & Fantasy, Action & Adventure",
       "tv_status": {
         "status": "Returning Series",
@@ -186740,7 +187417,7 @@
           "season": 1,
           "episode": 12,
           "air_date": "2026-05-24",
-          "name": "감독, 황동만입니다"
+          "name": "Episode 12"
         },
         "next_episode": null
       },
@@ -190932,13 +191609,13 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-22T23:00:33.913608",
+    "generated_at": "2026-12-23T04:45:51.913288",
     "start_date": "1990-01-01",
-    "end_date": "2026-12-22",
+    "end_date": "2026-12-23",
     "start_year": 1990,
     "start_month": 1,
-    "total_movies": 4678,
+    "total_movies": 4705,
     "total_tv": 1862,
-    "total_items": 6540
+    "total_items": 6567
   }
 }
