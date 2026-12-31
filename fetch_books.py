@@ -7,7 +7,7 @@ record, with Wikipedia as a fallback. No API key needed.
 
 Incremental: descriptions already in books.json are reused, so only new books cost requests.
 """
-import json, os, re, sys, time
+import html, json, os, re, sys, time
 from datetime import datetime
 import requests
 
@@ -204,6 +204,61 @@ for lo, hi in CLASSIC_PERIODS:
     print(f'  {lo}–{hi}: ≥{CLASSIC_MIN_READERS} readers → {n} books')
 print(f'\n✅ {len(docs)} works found\n')
 
+# ============= US CHARTS: NEW BOOKS THE US IS READING NOW =============
+# Open Library's readers log new books slowly, so a fresh release rarely clears the readers/ratings bar for months.
+# A book on a US chart (Apple Books US top paid, Goodreads US most read this week/month) that first came out in
+# the last CHART_FRESH_YEARS gets in without that bar; the kids/textbook/smut filters still apply. Once in, it stays.
+CHART_FRESH_YEARS = 1            # first published this year or last year
+def chart_key(t):
+    t = re.sub(r'\s*[\(\[].*?[\)\]]', '', (t or '').lower())          # "(Pulitzer Prize Winner)", "(Series #2)"
+    t = re.split(r'[:\u2014]| - ', t)[0]
+    return re.sub(r'[^a-z0-9]+', ' ', t).strip()
+def chart_apple():
+    d = get('https://itunes.apple.com/us/rss/topebooks/limit=200/json') or {}
+    out = []
+    for e in (d.get('feed') or {}).get('entry') or []:
+        cat = ((e.get('category') or {}).get('attributes') or {}).get('label', '')
+        out.append({'title': e['im:name']['label'], 'author': e['im:artist']['label'], 'kids': bool(re.search(r'kids|children', cat, re.I)),
+                    'summary': (e.get('summary') or {}).get('label', '')})
+    return out
+def chart_goodreads(duration):
+    try:
+        r = session.get('https://www.goodreads.com/book/most_read', params={'category': 'all', 'country': 'US', 'duration': duration},
+                        headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'}, timeout=60)
+        r.raise_for_status()
+    except requests.RequestException as e:
+        print(f'  ! Goodreads {duration}: {e}'); return []
+    titles = re.findall(r'class="bookTitle"[^>]*>\s*<span[^>]*>([^<]+)', r.text)
+    authors = re.findall(r'class="authorName"[^>]*><span[^>]*>([^<]+)', r.text)
+    return [{'title': html.unescape(t).strip(), 'author': re.sub(r'\s+', ' ', html.unescape(a)).strip(), 'kids': False, 'summary': ''}
+            for t, a in zip(titles, authors)]
+charted, chart_blurbs = {}, {}           # work key → chart label · Apple blurb for books Open Library has no description for
+for label, fn in [('Apple Books US', chart_apple), ('Goodreads US most read this week', lambda: chart_goodreads('w')),
+                  ('Goodreads US most read this month', lambda: chart_goodreads('m'))]:
+    rows, n = fn(), 0
+    for row in rows:
+        if row['kids']: continue
+        d = get(f'{OL}/search.json', title=chart_key(row['title']), author=row['author'], limit=5, fields=FIELDS, lang='en')
+        time.sleep(DELAY)
+        cands = [x for x in (d or {}).get('docs', []) if chart_key(x.get('title')) == chart_key(row['title']) and x.get('first_publish_year')]
+        if not cands: continue
+        doc = max(cands, key=lambda x: x.get('readinglog_count') or 0)
+        if not CURRENT_YEAR - CHART_FRESH_YEARS <= doc['first_publish_year'] <= CURRENT_YEAR: continue   # too old, or a pre-order
+        key = doc['key'].rsplit('/', 1)[-1]
+        docs.setdefault(key, doc)
+        if key not in charted: charted[key] = label; n += 1
+        if row['summary']: chart_blurbs[key] = row['summary']
+    print(f'  {label}: {len(rows)} on the chart → {n} fresh books matched in Open Library')
+# books that came in by a chart before keep their place after they drop off it
+gone = [k for k, b in old.items() if b.get('us_chart') and k not in docs]
+for i in range(0, len(gone), 50):
+    d = get(f'{OL}/search.json', q=' OR '.join(f'key:"/works/{k}"' for k in gone[i:i + 50]), limit=100, fields=FIELDS, lang='en')
+    time.sleep(DELAY)
+    for doc in (d or {}).get('docs', []):
+        docs.setdefault(doc['key'].rsplit('/', 1)[-1], doc)
+for k in gone: charted.setdefault(k, old[k]['us_chart'])
+print(f'📈 {len(charted)} books in by US charts ({len(gone)} from earlier runs)\n')
+
 # ============= BUILD RECORDS =============
 # Authors with any smut-tagged book lose all their 2005+ books (the untagged ones are the same fast food)
 smut_authors = set()
@@ -219,7 +274,7 @@ for i, (key, doc) in enumerate(docs.items()):
     if KIDS_TITLE_RE.search(doc.get('title') or '') or (doc.get('number_of_pages_median') and doc['number_of_pages_median'] < MIN_PAGES): skipped += 1; continue
     year = doc.get('first_publish_year') or 0
     if year >= SMUT_FROM_YEAR and (SMUT_RE.search(' | '.join(subjects)) or (doc.get('author_key') or [None])[0] in smut_authors): skipped += 1; continue
-    if (doc.get('ratings_count') or 0) < min_ratings_for_year(year) or (doc.get('ratings_average') or 0) < min_rating_for_year(year): skipped += 1; continue
+    if key not in charted and ((doc.get('ratings_count') or 0) < min_ratings_for_year(year) or (doc.get('ratings_average') or 0) < min_rating_for_year(year)): skipped += 1; continue
     prev = old.get(key)
     desc = (prev or {}).get('overview')
     if desc is None or (desc == '' and (prev or {}).get('desc_checked') != CURRENT_YEAR):
@@ -231,6 +286,7 @@ for i, (key, doc) in enumerate(docs.items()):
         if len(desc) < 60:
             w = wikipedia_description(doc['title'], (doc.get('author_name') or [''])[0]); wiki += 1
             if len(w) > len(desc): desc = w
+        if len(desc) < 60 and len(chart_blurbs.get(key, '')) > len(desc): desc = re.sub(r'\s+', ' ', chart_blurbs[key])[:1500]
         if not desc and doc.get('first_sentence'):
             fs = doc['first_sentence']; desc = fs[0] if isinstance(fs, list) else str(fs)
     if prev and prev.get('subjects_full'): subjects = list(dict.fromkeys(subjects + prev['subjects_full']))
@@ -276,6 +332,7 @@ for i, (key, doc) in enumerate(docs.items()):
         'type': book_type(subjects),
         'ebook': doc.get('ebook_access') or 'no_ebook',   # public | borrowable | printdisabled | no_ebook
         'ia': (doc.get('ia') or [None])[0],
+        'us_chart': charted.get(key),
     })
 
 books.sort(key=lambda b: (b['release_date'] or ''), reverse=True)

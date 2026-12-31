@@ -75,6 +75,13 @@ of the Deezer refresh (§4).
 `first_publish_year:Y readinglog_count:[T TO *] language:eng`, sorted by reading-log count.
 `T = 20 + 10 × (years old)` so new books need 20 readers, a 1990 book 380.
 
+**US charts (new releases):** Open Library readers log new books slowly, so fresh releases rarely clear
+that bar. Books on Apple Books US top paid (iTunes RSS, 200) or Goodreads US most read this week/month,
+first published this year or last year and already out, are matched in Open Library by title + author and
+get in without the readers/ratings bar (kids/textbook/smut filters still apply). They carry `us_chart`
+(the chart label) and keep their place after they drop off the chart. Apple's blurb fills a missing
+description.
+
 **Per book:** title, author, first publish year (+ best full date for "Most Recent"), cover id,
 rating (0–5) and ratings count, `readers` (reading-log count = "Most Readers"), pages,
 genres (subjects mapped through `GENRE_RULES`), `type` fiction/nonfiction (subject keywords),
